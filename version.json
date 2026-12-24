@@ -1,9 +1,9 @@
 {
- "version": "0.6.3",
+ "version": "0.7.0",
  "notas": [
-  "Escala nueva: puertas, bloques, casas y árboles un 25 % más grandes frente al personaje",
-  "Arco y ballesta: silenciosos, con flechas que caen, se clavan y se recogen",
-  "Sin parones al tocar los ajustes ni al cambiar a tercera persona"
+  "Primer jefe: El Segador. Busca la calavera en el mapa (M), al oeste del pueblo, y toca la campana",
+  "Forja, acero y la Guadaña del Segador al vencerlo",
+  "Lista de fabricar con rueda para ver todo"
  ],
  "archivos": [
   {
@@ -14,9 +14,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-a7d2975cc00c.pck.gz",
-   "size": 18848440,
-   "sha256": "a7d2975cc00c235cb3d2fcdb075266daaec0cc78489275be302b14792853e8f3"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-ac845b6add94.pck.gz",
+   "size": 22189650,
+   "sha256": "ac845b6add940ebb3711091c8847e2238c16e2072f29a236eb296ce0d3daa54d"
   }
  ],
  "lanzador": {
