@@ -1,10 +1,9 @@
 {
- "version": "0.6.0",
+ "version": "0.6.1",
  "notas": [
-  "Mapa de 4 x 4 km: nieve al norte y desierto al sur",
-  "Cuatro pueblos nuevos y 170 sitios por descubrir",
-  "Frío, calor, ventiscas y tormentas de polvo",
-  "Reapareces en el campamento más cercano"
+  "Arreglado: árboles que aparecían y desaparecían o eran invisibles",
+  "Talar tiene su propio golpe: a dos manos y de lado",
+  "Sonidos de tala, crujido y caída rehechos con grabaciones reales"
  ],
  "archivos": [
   {
@@ -15,9 +14,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-587b2b5f8030.pck.gz",
-   "size": 16761981,
-   "sha256": "587b2b5f80301c3a18ba9a520aaf1cf37e71a7cf798baa47d9145cbb048e5c56"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-4cb7af060f97.pck.gz",
+   "size": 16810498,
+   "sha256": "4cb7af060f97ece08796f6236f3f4a469c7046ff6f78517be878b002ac57319f"
   }
  ],
  "lanzador": {
