@@ -1,8 +1,10 @@
 {
- "version": "0.7.1",
+ "version": "0.7.2",
  "notas": [
-  "Cámara mucho más tranquila al pegar, talar, picar y recibir golpes",
-  "Nuevo ajuste: Movimiento de cámara (a cero no se mueve nada)"
+  "Minimapa arriba a la derecha, con tus amigos y marcas",
+  "La forja tiene su propia pantalla: solo sus recetas y qué te falta de cada material",
+  "El acero tiene icono propio, ya no se confunde con el hierro",
+  "Aviso en el menú cuando hay una versión nueva"
  ],
  "archivos": [
   {
@@ -13,9 +15,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-215e5e0ab509.pck.gz",
-   "size": 22196293,
-   "sha256": "215e5e0ab509dfa4991c8ba8682e019d6c68d170d5b3e5ee74d7a349d2b12ab5"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-6bc8c3413d33.pck.gz",
+   "size": 22211426,
+   "sha256": "6bc8c3413d33c3164d3d1f4026f200faf7726d90ad4281565229726615313a37"
   }
  ],
  "lanzador": {
