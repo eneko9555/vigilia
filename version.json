@@ -1,9 +1,10 @@
 {
- "version": "0.6.1",
+ "version": "0.6.2",
  "notas": [
-  "Arreglado: árboles que aparecían y desaparecían o eran invisibles",
-  "Talar tiene su propio golpe: a dos manos y de lado",
-  "Sonidos de tala, crujido y caída rehechos con grabaciones reales"
+  "Árboles nuevos: pinos con ramas de verdad y copas hechas de hojas, con el sol pasando entre ellas",
+  "Sonidos nuevos grabados de verdad: hachazos, golpes, pisadas, zombis, pájaros, lluvia y fuego, con muchas variantes",
+  "Jugar juntos sin abrir puertos: crea la partida y pasa a tu amigo el código de 6 letras (está también en Esc)",
+  "Créditos en el menú"
  ],
  "archivos": [
   {
@@ -14,9 +15,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-4cb7af060f97.pck.gz",
-   "size": 16810498,
-   "sha256": "4cb7af060f97ece08796f6236f3f4a469c7046ff6f78517be878b002ac57319f"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-4e98e4f0cc5e.pck.gz",
+   "size": 18611987,
+   "sha256": "4e98e4f0cc5e0c119fb3f92784242c2e2822228e7be512f0f04d2da2676af456"
   }
  ],
  "lanzador": {
