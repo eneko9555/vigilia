@@ -19,5 +19,12 @@
    "size": 16761981,
    "sha256": "587b2b5f80301c3a18ba9a520aaf1cf37e71a7cf798baa47d9145cbb048e5c56"
   }
- ]
+ ],
+ "lanzador": {
+  "name": "VigiliaLauncher.exe",
+  "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/lanzador-0e4a3ef0782c.exe.gz",
+  "size": 3434459,
+  "sha256": "0e4a3ef0782c9a49947d00d078e4616d09b1c8e4cf8674657aa99ec1f7fd6f03"
+ },
+ "lanzador_version": "2"
 }
