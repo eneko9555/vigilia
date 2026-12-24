@@ -1,0 +1,23 @@
+{
+ "version": "0.6.0",
+ "notas": [
+  "Mapa de 4 x 4 km: nieve al norte y desierto al sur",
+  "Cuatro pueblos nuevos y 170 sitios por descubrir",
+  "Frío, calor, ventiscas y tormentas de polvo",
+  "Reapareces en el campamento más cercano"
+ ],
+ "archivos": [
+  {
+   "name": "juego.exe",
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-4261311bb86c.exe.gz",
+   "size": 37317251,
+   "sha256": "4261311bb86c49fff5785801e81a9a976fa927f4ba3f0a51a4734b1e85befae7"
+  },
+  {
+   "name": "juego.pck",
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-587b2b5f8030.pck.gz",
+   "size": 16761981,
+   "sha256": "587b2b5f80301c3a18ba9a520aaf1cf37e71a7cf798baa47d9145cbb048e5c56"
+  }
+ ]
+}
