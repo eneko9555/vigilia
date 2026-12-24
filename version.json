@@ -1,9 +1,8 @@
 {
- "version": "0.7.0",
+ "version": "0.7.1",
  "notas": [
-  "Primer jefe: El Segador. Busca la calavera en el mapa (M), al oeste del pueblo, y toca la campana",
-  "Forja, acero y la Guadaña del Segador al vencerlo",
-  "Lista de fabricar con rueda para ver todo"
+  "Cámara mucho más tranquila al pegar, talar, picar y recibir golpes",
+  "Nuevo ajuste: Movimiento de cámara (a cero no se mueve nada)"
  ],
  "archivos": [
   {
@@ -14,9 +13,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-ac845b6add94.pck.gz",
-   "size": 22189650,
-   "sha256": "ac845b6add940ebb3711091c8847e2238c16e2072f29a236eb296ce0d3daa54d"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-215e5e0ab509.pck.gz",
+   "size": 22196293,
+   "sha256": "215e5e0ab509dfa4991c8ba8682e019d6c68d170d5b3e5ee74d7a349d2b12ab5"
   }
  ],
  "lanzador": {
