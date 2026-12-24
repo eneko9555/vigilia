@@ -1,9 +1,7 @@
 {
- "version": "0.7.3",
+ "version": "0.7.4",
  "notas": [
-  "Noches oscuras de verdad: la linterna, las farolas y el fuego importan",
-  "Ajuste nuevo: Claridad de la noche",
-  "El minimapa ya no deslumbra de noche"
+  "Los días duran 30 minutos: 20 de día y 10 de noche"
  ],
  "archivos": [
   {
@@ -14,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-2fbb275e1045.pck.gz",
-   "size": 22217339,
-   "sha256": "2fbb275e1045d5bcf081799f377d7a4dc455a22743ed7aefa00901e8d62c8536"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-219400039e89.pck.gz",
+   "size": 22217603,
+   "sha256": "219400039e8964d41724a2bbde22d0c5a1748c95c91fbaf167a653fd03a2a26d"
   }
  ],
  "lanzador": {
