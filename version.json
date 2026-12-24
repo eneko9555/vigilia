@@ -1,10 +1,9 @@
 {
- "version": "0.6.2",
+ "version": "0.6.3",
  "notas": [
-  "Árboles nuevos: pinos con ramas de verdad y copas hechas de hojas, con el sol pasando entre ellas",
-  "Sonidos nuevos grabados de verdad: hachazos, golpes, pisadas, zombis, pájaros, lluvia y fuego, con muchas variantes",
-  "Jugar juntos sin abrir puertos: crea la partida y pasa a tu amigo el código de 6 letras (está también en Esc)",
-  "Créditos en el menú"
+  "Escala nueva: puertas, bloques, casas y árboles un 25 % más grandes frente al personaje",
+  "Arco y ballesta: silenciosos, con flechas que caen, se clavan y se recogen",
+  "Sin parones al tocar los ajustes ni al cambiar a tercera persona"
  ],
  "archivos": [
   {
@@ -15,9 +14,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-4e98e4f0cc5e.pck.gz",
-   "size": 18611987,
-   "sha256": "4e98e4f0cc5e0c119fb3f92784242c2e2822228e7be512f0f04d2da2676af456"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-a7d2975cc00c.pck.gz",
+   "size": 18848440,
+   "sha256": "a7d2975cc00c235cb3d2fcdb075266daaec0cc78489275be302b14792853e8f3"
   }
  ],
  "lanzador": {
