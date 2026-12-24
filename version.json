@@ -1,11 +1,9 @@
 {
- "version": "0.13.0",
+ "version": "0.14.0",
  "notas": [
-  "Taller mecánico y vehículos: bici, moto, todoterreno y girocóptero, cada uno con tres niveles",
-  "Caben amigos: dos en la moto y el girocóptero, cuatro en el todoterreno. El que va de pasajero puede disparar",
-  "Desguaza coches con la llave inglesa para sacar ruedas, baterías, motores y gasolina",
-  "Maletero, gasolina, averías y reparación. La gasolina también se hace con maíz",
-  "Oficio nuevo: Mecánica"
+  "Nueve edificios nuevos repartidos por la pradera lejana: ermita, serrería, escuela, bomberos, emisora, hospital, almacén, cárcel y mansión",
+  "Cada sitio tiene su nivel, de I a V: más nivel, más zombis, más duros y mejor botín. Lo ves en el mapa",
+  "Encargos en sitios lejanos que pagan más"
  ],
  "archivos": [
   {
@@ -16,9 +14,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-3b88fd80bea0.pck.gz",
-   "size": 42305837,
-   "sha256": "3b88fd80bea06a28ac1060a2f3e8a8bda03e7a6e303398b04a70c8c225b6b671"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-3eaebf351c7f.pck.gz",
+   "size": 42336420,
+   "sha256": "3eaebf351c7f4ffab679541488c2d3d5dc8baf4fb156394f5f7351b90de4d296"
   }
  ],
  "lanzador": {
