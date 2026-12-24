@@ -1,12 +1,12 @@
 {
- "version": "0.11.0",
+ "version": "0.12.0",
  "notas": [
-  "Siete zombis nuevos: obrero, hinchado, escupidor, antidisturbios, aulladora, bombero y reptador, más perros podridos. Cada uno hace algo distinto",
-  "Rangos: normal, veterano y élite, cada vez más comunes con los días",
-  "Minijefes con mecánicas propias: el Perrero, el Gasolinero, el Leñador y la Novia. Vuelven a los cuatro días con más rango y mejor botín",
-  "Los animales tienen esqueleto: andan, trotan, galopan, pastan, te miran y caen",
-  "Arreglado: algunas cosas de las misiones no se podían coger con la E",
-  "El Segador ya usa sus ataques a distancia"
+  "Ya se puede cavar: pozos, túneles y minas con pala y pico. Bajo tierra hay hierro, carbón, salitre y cristal",
+  "Cinco mazmorras bajo la pradera: bodega, alcantarilla, cripta, mina vieja y búnker, con guardia y cofre grande",
+  "Si te escondes bajo tierra, los zombis buscan la entrada o cavan hasta ti",
+  "Ocho misiones de historia nuevas y seis encargos al día con dificultad fácil, normal y difícil",
+  "Mapa: nivel de cada sitio, buscados, mazmorras y lo que se saca en cada zona",
+  "La nieve y el desierto rinden más, y lo que ya te queda pequeño da menos experiencia"
  ],
  "archivos": [
   {
@@ -17,9 +17,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-1e7ea86b859a.pck.gz",
-   "size": 41012203,
-   "sha256": "1e7ea86b859a23904d9aa387e9213ab26074cf125ccbc4af5929926350ad614d"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-20aed6a15304.pck.gz",
+   "size": 41339054,
+   "sha256": "20aed6a15304288f4ea35769df16b9a1304dfe4c9e01e5e8b73891bba6e60f08"
   }
  ],
  "lanzador": {
