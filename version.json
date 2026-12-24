@@ -1,10 +1,9 @@
 {
- "version": "0.7.2",
+ "version": "0.7.3",
  "notas": [
-  "Minimapa arriba a la derecha, con tus amigos y marcas",
-  "La forja tiene su propia pantalla: solo sus recetas y qué te falta de cada material",
-  "El acero tiene icono propio, ya no se confunde con el hierro",
-  "Aviso en el menú cuando hay una versión nueva"
+  "Noches oscuras de verdad: la linterna, las farolas y el fuego importan",
+  "Ajuste nuevo: Claridad de la noche",
+  "El minimapa ya no deslumbra de noche"
  ],
  "archivos": [
   {
@@ -15,9 +14,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-6bc8c3413d33.pck.gz",
-   "size": 22211426,
-   "sha256": "6bc8c3413d33c3164d3d1f4026f200faf7726d90ad4281565229726615313a37"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-2fbb275e1045.pck.gz",
+   "size": 22217339,
+   "sha256": "2fbb275e1045d5bcf081799f377d7a4dc455a22743ed7aefa00901e8d62c8536"
   }
  ],
  "lanzador": {
