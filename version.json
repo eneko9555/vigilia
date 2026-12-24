@@ -1,12 +1,11 @@
 {
- "version": "0.12.0",
+ "version": "0.13.0",
  "notas": [
-  "Ya se puede cavar: pozos, túneles y minas con pala y pico. Bajo tierra hay hierro, carbón, salitre y cristal",
-  "Cinco mazmorras bajo la pradera: bodega, alcantarilla, cripta, mina vieja y búnker, con guardia y cofre grande",
-  "Si te escondes bajo tierra, los zombis buscan la entrada o cavan hasta ti",
-  "Ocho misiones de historia nuevas y seis encargos al día con dificultad fácil, normal y difícil",
-  "Mapa: nivel de cada sitio, buscados, mazmorras y lo que se saca en cada zona",
-  "La nieve y el desierto rinden más, y lo que ya te queda pequeño da menos experiencia"
+  "Taller mecánico y vehículos: bici, moto, todoterreno y girocóptero, cada uno con tres niveles",
+  "Caben amigos: dos en la moto y el girocóptero, cuatro en el todoterreno. El que va de pasajero puede disparar",
+  "Desguaza coches con la llave inglesa para sacar ruedas, baterías, motores y gasolina",
+  "Maletero, gasolina, averías y reparación. La gasolina también se hace con maíz",
+  "Oficio nuevo: Mecánica"
  ],
  "archivos": [
   {
@@ -17,9 +16,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-20aed6a15304.pck.gz",
-   "size": 41339054,
-   "sha256": "20aed6a15304288f4ea35769df16b9a1304dfe4c9e01e5e8b73891bba6e60f08"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-3b88fd80bea0.pck.gz",
+   "size": 42305837,
+   "sha256": "3b88fd80bea06a28ac1060a2f3e8a8bda03e7a6e303398b04a70c8c225b6b671"
   }
  ],
  "lanzador": {
