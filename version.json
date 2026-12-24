@@ -1,14 +1,12 @@
 {
- "version": "0.10.0",
+ "version": "0.11.0",
  "notas": [
-  "Construcción nueva: 16 piezas en madera, piedra, hierro y acero. Las paredes, puertas y barrotes se pegan al borde (T abre el menú, R gira, B cambia el material)",
-  "Todo lo que fabricas lleva su tiempo, con cola. Las estaciones siguen trabajando solas y luego recoges",
-  "Hoguera que puedes construir en tu base",
-  "Pesca: caña, cebo, cuatro peces y su propio oficio",
-  "Zombis más listos: te rodean, saltan, trepan, usan escaleras y se amontonan contra los muros. Un techo o un alero los para",
-  "Los bloques aguantan cuatro veces más y las noches rojas traen oleadas mucho más grandes hasta el amanecer",
-  "Animaciones nuevas: voltereta, trepar, comer, beber, vendarte y rebuscar. El avión de suministros se ve cruzar el cielo",
-  "El botín del suelo brilla según lo bueno que sea"
+  "Siete zombis nuevos: obrero, hinchado, escupidor, antidisturbios, aulladora, bombero y reptador, más perros podridos. Cada uno hace algo distinto",
+  "Rangos: normal, veterano y élite, cada vez más comunes con los días",
+  "Minijefes con mecánicas propias: el Perrero, el Gasolinero, el Leñador y la Novia. Vuelven a los cuatro días con más rango y mejor botín",
+  "Los animales tienen esqueleto: andan, trotan, galopan, pastan, te miran y caen",
+  "Arreglado: algunas cosas de las misiones no se podían coger con la E",
+  "El Segador ya usa sus ataques a distancia"
  ],
  "archivos": [
   {
@@ -19,9 +17,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-7e81eb102a16.pck.gz",
-   "size": 36191686,
-   "sha256": "7e81eb102a16f2ea333d0190e2a82b59b68138e27c6c1c471246c1318dd61724"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-1e7ea86b859a.pck.gz",
+   "size": 41012203,
+   "sha256": "1e7ea86b859a23904d9aa387e9213ab26074cf125ccbc4af5929926350ad614d"
   }
  ],
  "lanzador": {
