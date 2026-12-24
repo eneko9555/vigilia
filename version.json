@@ -1,14 +1,15 @@
 {
- "version": "0.8.0",
+ "version": "0.9.0",
  "notas": [
-  "Refugio La Linterna: cuatro vecinos, tienda y encargos diarios",
-  "Historia de la pradera: 11 misiones hasta dejar el valle limpio",
-  "Tres etapas: madera y piedra, hierro y acero. Tecla J para verlo",
-  "Oficios que suben con el uso y 18 habilidades especiales (tecla K)",
-  "Armas y ropa con cinco calidades, y se mejoran",
-  "Noche roja cada 4 a 6 días: el día sale en rojo y vienen oleadas hasta el amanecer",
-  "Seis trampas y ballestas automáticas, que se aprenden con planos",
-  "Días de 45 minutos y todo el valle equilibrado de nuevo"
+  "Empiezas sin nada, con una introducción nueva: las primeras herramientas te las haces con lo que hay por el suelo",
+  "Partida mucho más larga: 26 misiones, el hierro llega tras la primera noche roja y el Segador después de la tercera",
+  "Las armas buenas ya no salen al principio: el botín va con lo que sabes fabricar",
+  "Oficios hasta nivel 100, con cinco mejoras cada uno. Árboles, rocas y recetas piden nivel",
+  "30 habilidades en cinco ramas, con cinco activas en la tecla X",
+  "Granja, huertos, cocina, mesa de química y banco de trabajo",
+  "Sucesos por el mapa y ayudantes para tu base",
+  "Trepar: salta y agárrate al borde. Bombas y molotov con fuerza a elegir. Escaleras una encima de otra",
+  "Arreglado: la gasolinera se puede recorrer y ya no te hundes en los coches. Las hordas solo vienen de noche"
  ],
  "archivos": [
   {
@@ -19,9 +20,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-1c67a6988841.pck.gz",
-   "size": 25414307,
-   "sha256": "1c67a6988841d67dae5200b0e6ba1ec02eb9c507cd95ab405ba8b0377fa2bd13"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-e92fe814db91.pck.gz",
+   "size": 34260850,
+   "sha256": "e92fe814db91d0a3945bf6321bd9ffb1e14bfccb1d0cdff298c590eb32f2ed5c"
   }
  ],
  "lanzador": {
