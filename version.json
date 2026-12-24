@@ -1,7 +1,14 @@
 {
- "version": "0.7.4",
+ "version": "0.8.0",
  "notas": [
-  "Los días duran 30 minutos: 20 de día y 10 de noche"
+  "Refugio La Linterna: cuatro vecinos, tienda y encargos diarios",
+  "Historia de la pradera: 11 misiones hasta dejar el valle limpio",
+  "Tres etapas: madera y piedra, hierro y acero. Tecla J para verlo",
+  "Oficios que suben con el uso y 18 habilidades especiales (tecla K)",
+  "Armas y ropa con cinco calidades, y se mejoran",
+  "Noche roja cada 4 a 6 días: el día sale en rojo y vienen oleadas hasta el amanecer",
+  "Seis trampas y ballestas automáticas, que se aprenden con planos",
+  "Días de 45 minutos y todo el valle equilibrado de nuevo"
  ],
  "archivos": [
   {
@@ -12,9 +19,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-219400039e89.pck.gz",
-   "size": 22217603,
-   "sha256": "219400039e8964d41724a2bbde22d0c5a1748c95c91fbaf167a653fd03a2a26d"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-1c67a6988841.pck.gz",
+   "size": 25414307,
+   "sha256": "1c67a6988841d67dae5200b0e6ba1ec02eb9c507cd95ab405ba8b0377fa2bd13"
   }
  ],
  "lanzador": {
