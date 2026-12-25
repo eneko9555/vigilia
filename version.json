@@ -1,15 +1,13 @@
 {
- "version": "0.26.0",
+ "version": "0.27.0",
  "notas": [
-  "Los 22 edificios grandes, rehechos por dentro: habitaciones con sentido, puertas en su sitio y el doble de muebles",
-  "30 muebles nuevos: pizarras, literas, recepciones, consolas, maquinaria, camas de hotel y más",
-  "Lo que ya has registrado se ve abierto o vacío",
-  "El generador suena, da luz y las oleadas salen dentro del edificio",
-  "Flecha con nombre y planta para lo que buscas en los encargos, visible a través de paredes",
-  "Seis mods nuevos: cuatro para herramientas y dos para vehículos",
-  "En el suelo hay montoncitos de ramas y piedras; los troncos se cortan con el hacha",
-  "Las cabezas salen con menos fuerza y ruedan mucho menos",
-  "El Segador, más duro"
+  "Bestiario en la J: cada bicho con su vida, su punto débil y todo lo que puede soltar con su porcentaje. Con la L abres la ficha del que estás mirando",
+  "Buscados y jefes: el arma y el mod ya no salen seguros la primera vez. Van con porcentaje, que sube cada vez que no te toca, y cada jugador tira por su cuenta",
+  "Hordas y edificios grandes mucho más ligeros: lo que tapan paredes y suelos ya no se dibuja, y los zombis lejanos cuestan menos",
+  "Ajuste nuevo: Mantener la fluidez en las hordas. Si los FPS caen, baja solo lo que menos se nota y luego lo vuelve a subir",
+  "Se sube de nivel y de oficio más despacio, y hay menos botín en casas y contenedores",
+  "En nieve y desierto, los encargos fáciles ya no te mandan a edificios grandes",
+  "Arreglado un error al señalar un mod de herramienta"
  ],
  "archivos": [
   {
@@ -20,9 +18,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-c86409b9d266.pck.gz",
-   "size": 71275903,
-   "sha256": "c86409b9d266eab7947f7a189f27a4178fae1e75100dd25e7413aae031f111c4"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-a168844ab04c.pck.gz",
+   "size": 73477185,
+   "sha256": "a168844ab04caac0ee887b8e807f57809e3cf9e14977bb08c61acfc55a91ac32"
   }
  ],
  "lanzador": {
