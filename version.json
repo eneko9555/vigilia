@@ -1,14 +1,16 @@
 {
- "version": "0.23.0",
+ "version": "0.24.0",
  "notas": [
-  "Combate nuevo: cada arma tiene su ritmo, su combo y su golpe cargado especial. El mazo, a dos manos",
-  "Talar, picar y cavar: animaciones con peso, trozos con aristas, golpe cargado con clic derecho y vida de lo que golpeas",
-  "Brazos y piernas que se arrancan, y sangre que salpica, gotea y mancha (Ajustes: nada, normal o mucha)",
-  "El hambre y la sed bajan el aguante máximo. Los platos suben vida y aguante, y puedes llevar dos a la vez",
-  "Habilidades: rama General para todos con sus propios puntos, y Superviviente renovado. Se devuelven todos tus puntos",
-  "Cinco flechas nuevas (B para cambiar), y ya salen rectas sin apuntar",
-  "Martillo neumático, termómetro con grados y 8 planos de grupo más",
-  "El girocóptero baja con la C, y cavar ya no se atasca en los bordes"
+  "MODS: 28 mejoras para armas, armadura y vehículos que sueltan los jefes, los minijefes y a veces los élite. Cada jefe tiene la suya. Se ponen y se funden en el banco de trabajo",
+  "Panel del enemigo: estados con su tiempo, a qué es débil, qué mejora propia lleva y, en jefes y élites, qué puede soltar",
+  "Los élite tienen ahora una mejora propia: blindado, furioso, explosivo, se regenera, te roba vida o es rápido",
+  "Tres mochilas que se fabrican y se llevan a la espalda, cofres de hierro y de acero más grandes, cofres con nombre",
+  "Botón para guardar en los cofres de al lado lo que ya tienen, y se fabrica y construye con lo que hay en ellos",
+  "Continuar ya no te deja solo: elige entre seguir con amigos o tú solo, y se puede abrir la partida a un amigo desde el menú de pausa",
+  "Construir: la pieza ya no se coloca sola al elegirla ni se queda bloqueada, y te dice por qué no se puede poner",
+  "Las cabezas botan y ruedan como una pelota, y se les puede dar una patada",
+  "Arreglado: sangre y trozos flotando o pegados a la pantalla, y escaleras de las mazmorras al revés",
+  "Más aguante de inicio, sube al correr, y Fuelle está abierta desde el principio. Los bordillos se suben andando"
  ],
  "archivos": [
   {
@@ -19,9 +21,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-18cb306914c8.pck.gz",
-   "size": 69544894,
-   "sha256": "18cb306914c813f35757d14c6becb972b8fda4ae01146d88e9fd470d08dd0f15"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-48c102d02105.pck.gz",
+   "size": 70375141,
+   "sha256": "48c102d02105c3a5ce1780290a689368f6947d8c9c991aff4e312f80a3eb270e"
   }
  ],
  "lanzador": {
