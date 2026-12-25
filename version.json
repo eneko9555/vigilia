@@ -1,14 +1,9 @@
 {
- "version": "0.20.0",
+ "version": "0.21.0",
  "notas": [
-  "El desierto ya es un bioma completo: Pozo Hondo, con Zahra, Ulises, Carmela y Fermín, sus tiendas, 16 misiones y sus encargos",
-  "Zombis nuevos del sur: momias que te enganchan con las vendas, saqueadores que disparan, enterrados que salen de la arena y escorpiones gigantes",
-  "Tres minijefes: La Reina Escorpión, El Sacerdote y El Buitre. Y en la pirámide, si dejas la ofrenda, El Faraón",
-  "Tres mazmorras: la tumba menor, la mina de azufre y la tumba del Faraón",
-  "Motel, museo, casino, cantina y templo, con camellos y cabras",
-  "Rocas y vetas de obsidiana y azufre",
-  "La nieve y el desierto aprietan más, para que el equipo bueno haga falta",
-  "Arreglado un cierre inesperado que podía pasar muy de vez en cuando"
+  "Calidad Legendaria: con un trofeo del Coloso y otro del Faraón, en tu forja",
+  "El mapa ya enseña bien todos los recursos de la nieve y del desierto",
+  "Repaso general de textos y equilibrio de los tres biomas"
  ],
  "archivos": [
   {
@@ -19,9 +14,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-d820ce89f23f.pck.gz",
-   "size": 69255885,
-   "sha256": "d820ce89f23f856015561cd612baf4bedd62e55f20265bd88ab575858c135a16"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-1bc82a71d35b.pck.gz",
+   "size": 69256921,
+   "sha256": "1bc82a71d35b6c5a220f279cd7b4c1ab36db7ecdedf3c0ab086b8996de1cc40e"
   }
  ],
  "lanzador": {
