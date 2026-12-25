@@ -1,16 +1,14 @@
 {
- "version": "0.24.0",
+ "version": "0.25.0",
  "notas": [
-  "MODS: 28 mejoras para armas, armadura y vehículos que sueltan los jefes, los minijefes y a veces los élite. Cada jefe tiene la suya. Se ponen y se funden en el banco de trabajo",
-  "Panel del enemigo: estados con su tiempo, a qué es débil, qué mejora propia lleva y, en jefes y élites, qué puede soltar",
-  "Los élite tienen ahora una mejora propia: blindado, furioso, explosivo, se regenera, te roba vida o es rápido",
-  "Tres mochilas que se fabrican y se llevan a la espalda, cofres de hierro y de acero más grandes, cofres con nombre",
-  "Botón para guardar en los cofres de al lado lo que ya tienen, y se fabrica y construye con lo que hay en ellos",
-  "Continuar ya no te deja solo: elige entre seguir con amigos o tú solo, y se puede abrir la partida a un amigo desde el menú de pausa",
-  "Construir: la pieza ya no se coloca sola al elegirla ni se queda bloqueada, y te dice por qué no se puede poner",
-  "Las cabezas botan y ruedan como una pelota, y se les puede dar una patada",
-  "Arreglado: sangre y trozos flotando o pegados a la pantalla, y escaleras de las mazmorras al revés",
-  "Más aguante de inicio, sube al correr, y Fuelle está abierta desde el principio. Los bordillos se suben andando"
+  "EDIFICIOS GRANDES: 22 tipos de 3, 4 y 5 plantas repartidos por los tres biomas. El hospital, la cárcel, la mansión o el hotel ahora se recorren de verdad, con escaleras, pasillos cortados, cofre arriba y quien lo guarda",
+  "Edificios nuevos: Torre Aldaya, Banco del Valle, Galerías Valle, Fábrica textil, Sanatorio, Base Lince, Central eléctrica, Gran Bazar, Refinería Sur y Gran Hotel Mirador",
+  "MAZMORRAS CON PLANTAS: tantas como su nivel. El búnker tiene 5. Cada planta se cierra con una reja que se abre con una palanca, con la llave que lleva uno de los grandes o limpiándola",
+  "ENCARGOS LARGOS: ocho tipos con varias fases. Rescatar gente, defender un emisor, volar nidos, seguir huellas, repartir contra reloj, dar la luz, escoltar a alguien y reventar cajas fuertes",
+  "Los encargos no repiten tipo ni sitio de un día para otro",
+  "Escalera de incendios en la última planta para bajar rápido por fuera",
+  "Los zombis suben y bajan por edificios de varias plantas y por mazmorras con pisos",
+  "En los sitios nuevos el botín está rehecho. Lo que tenías construido y guardado se conserva"
  ],
  "archivos": [
   {
@@ -21,9 +19,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-48c102d02105.pck.gz",
-   "size": 70375141,
-   "sha256": "48c102d02105c3a5ce1780290a689368f6947d8c9c991aff4e312f80a3eb270e"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-203c3c1ab9d1.pck.gz",
+   "size": 70552845,
+   "sha256": "203c3c1ab9d1cce372085955c02b62cfaa0f321f11d9452172f6c6ef1ea3a0aa"
   }
  ],
  "lanzador": {
