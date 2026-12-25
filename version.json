@@ -1,9 +1,8 @@
 {
- "version": "0.16.1",
+ "version": "0.16.2",
  "notas": [
-  "Las nubes de polvo y humo se reutilizan: menos tirones en peleas grandes y un posible cierre inesperado menos",
-  "El tablón de encargos se lee mejor",
-  "Golpear cosas del mundo ya no puede dar error"
+  "Arreglado: salían bolas de luz blancas en los zombis",
+  "El sol ya no deslumbra ni lava la imagen"
  ],
  "archivos": [
   {
@@ -14,9 +13,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-494bdfcdf851.pck.gz",
-   "size": 42346579,
-   "sha256": "494bdfcdf8510c1ef1259e4896b149155659beeabb6f9009da77267f19f2bf12"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-60be392506c2.pck.gz",
+   "size": 42341405,
+   "sha256": "60be392506c2ffd59021df229a3bb6de25b39a669d6732f507744206af807ea2"
   }
  ],
  "lanzador": {
