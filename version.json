@@ -1,15 +1,12 @@
 {
- "version": "0.17.0",
+ "version": "0.18.0",
  "notas": [
-  "Fuera las etapas: cada cosa se aprende con tu oficio, su estación y sus materiales",
-  "Al crear partida eliges dificultad, modo creativo y 17 ajustes. El anfitrión puede cambiarlos en la pausa",
-  "Modo creativo: catálogo de todo, construir gratis y volar con dos toques al Espacio",
-  "Clic derecho en la mochila: usar, llevar en la mano, partir, desmontar, guardar o tirar",
-  "Al señalar un material en Fabricar te dice qué es y de dónde sale",
-  "Dejar pulsado al talar, picar o cavar ya no se queda parado",
-  "Comer, beber y vendarse se ve en tercera persona y lo ven tus amigos",
-  "Hordas más grandes y noche roja cada 4 a 6 días",
-  "La Linterna cierra de 21:00 a 5:00"
+  "Habilidades nuevas: seis estilos de juego (Carnicero, Demoledor, Pistolero, Cazador, Ingeniero, Superviviente), 54 habilidades y una maestría por estilo. Tus puntos se te devuelven para que elijas otra vez",
+  "Ocho equipos completos de cuatro piezas: con dos hay ventaja, con las cuatro cambia cómo juegas. Se consiguen con insignias de minijefes, jefes y mazmorras",
+  "Las estaciones suben a nivel II y III desde su propia pantalla: abren recetas, van más rápido y lo que haces sale con mejor calidad",
+  "Armas nuevas: cuchilla de carnicero, maza de púas, lanza, arco compuesto, clavadora, carabina y torreta para la base. Las de nivel III llegan con la nieve y el desierto",
+  "Heridas que sangran, zombis congelados, veneno y aturdidos: se ven y funcionan en coop",
+  "Los oficios tienen su propia pestaña en el cuaderno"
  ],
  "archivos": [
   {
@@ -20,9 +17,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-f9d0efcc074f.pck.gz",
-   "size": 42355404,
-   "sha256": "f9d0efcc074faa029bf9bcc2c850ae4f2dc01c550594bea49f7cdfd4e0e0fa50"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-2c80e0c7bf11.pck.gz",
+   "size": 50862859,
+   "sha256": "2c80e0c7bf116e50b5fb762a1194638e19744abd7cadfea36732e9bd56cb07b1"
   }
  ],
  "lanzador": {
