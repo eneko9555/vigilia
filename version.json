@@ -1,9 +1,17 @@
 {
- "version": "0.21.0",
+ "version": "0.22.0",
  "notas": [
-  "Calidad Legendaria: con un trofeo del Coloso y otro del Faraón, en tu forja",
-  "El mapa ya enseña bien todos los recursos de la nieve y del desierto",
-  "Repaso general de textos y equilibrio de los tres biomas"
+  "El suelo de la pantalla de inicio ya se ve bien y el menú de pausa cabe entero, por páginas",
+  "Al empezar hay pantalla de carga con progreso, sin tirones, y se juega en tercera persona por defecto (V para cambiar)",
+  "Martillo nuevo: repara y mejora con clic, quita piezas manteniendo clic derecho y recuperas el material. La T abre el menú de construcción y la rueda solo cambia de objeto",
+  "Los planos ahora son mejoras para todo el grupo: cofres más grandes, muros más duros, huertos rápidos y más. Tienen su pestaña en el cuaderno",
+  "Los conjuntos salen casi siempre de tu estilo de juego, en cualquier zona",
+  "Construir sube haciendo cosas nuevas, no repitiendo la misma",
+  "Las casas se rellenan solas a los 4 días, y en el momento si aceptas un encargo allí",
+  "Modo creativo: con la N se abre un menú con todos los objetos, piezas, vehículos y criaturas",
+  "Las bolsas del suelo ya no brillan ni parpadean",
+  "Mira a pantalla completa también en tercera persona",
+  "FPS con Ctrl + U"
  ],
  "archivos": [
   {
@@ -14,9 +22,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-1bc82a71d35b.pck.gz",
-   "size": 69256921,
-   "sha256": "1bc82a71d35b6c5a220f279cd7b4c1ab36db7ecdedf3c0ab086b8996de1cc40e"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-6a749e27ab47.pck.gz",
+   "size": 69293821,
+   "sha256": "6a749e27ab47f63cbc075fc8c9e8524ed6c16bb9b2faa56e328fadcaefd0d2be"
   }
  ],
  "lanzador": {
