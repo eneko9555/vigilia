@@ -1,14 +1,15 @@
 {
- "version": "0.25.0",
+ "version": "0.25.1",
  "notas": [
-  "EDIFICIOS GRANDES: 22 tipos de 3, 4 y 5 plantas repartidos por los tres biomas. El hospital, la cárcel, la mansión o el hotel ahora se recorren de verdad, con escaleras, pasillos cortados, cofre arriba y quien lo guarda",
-  "Edificios nuevos: Torre Aldaya, Banco del Valle, Galerías Valle, Fábrica textil, Sanatorio, Base Lince, Central eléctrica, Gran Bazar, Refinería Sur y Gran Hotel Mirador",
-  "MAZMORRAS CON PLANTAS: tantas como su nivel. El búnker tiene 5. Cada planta se cierra con una reja que se abre con una palanca, con la llave que lleva uno de los grandes o limpiándola",
-  "ENCARGOS LARGOS: ocho tipos con varias fases. Rescatar gente, defender un emisor, volar nidos, seguir huellas, repartir contra reloj, dar la luz, escoltar a alguien y reventar cajas fuertes",
-  "Los encargos no repiten tipo ni sitio de un día para otro",
-  "Escalera de incendios en la última planta para bajar rápido por fuera",
-  "Los zombis suben y bajan por edificios de varias plantas y por mazmorras con pisos",
-  "En los sitios nuevos el botín está rehecho. Lo que tenías construido y guardado se conserva"
+  "Hoguera, cofres, estaciones y trampas ya no flotan: se apoyan en el suelo, también en cuesta",
+  "Hitbox rehecho: cada mueble, coche, roca y objeto choca con la forma que se ve",
+  "Mapa limpio: iconos con leyenda, y el nombre al pasar el ratón",
+  "Barras de los zombis con palabras: a qué son débiles y qué les pasa",
+  "Normal más duro: zombis con más vida, daño y velocidad, y menos botín",
+  "Los zombis sueltan bolsa solo un 5% de las veces, y los mods de minijefes salen menos",
+  "Los encargos fáciles ya no te mandan a edificios de varias plantas",
+  "Las misiones de aguantar noches rojas corren aparte y no frenan la historia",
+  "Los terrones al cavar ya no saltan a la pantalla"
  ],
  "archivos": [
   {
@@ -19,9 +20,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-203c3c1ab9d1.pck.gz",
-   "size": 70552845,
-   "sha256": "203c3c1ab9d1cce372085955c02b62cfaa0f321f11d9452172f6c6ef1ea3a0aa"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-34f73e51a09e.pck.gz",
+   "size": 70575833,
+   "sha256": "34f73e51a09e875b91dbab6d923f7186b6e1db0236c3aa381f3ddd55adc35c29"
   }
  ],
  "lanzador": {
