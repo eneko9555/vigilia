@@ -1,15 +1,15 @@
 {
- "version": "0.25.1",
+ "version": "0.26.0",
  "notas": [
-  "Hoguera, cofres, estaciones y trampas ya no flotan: se apoyan en el suelo, también en cuesta",
-  "Hitbox rehecho: cada mueble, coche, roca y objeto choca con la forma que se ve",
-  "Mapa limpio: iconos con leyenda, y el nombre al pasar el ratón",
-  "Barras de los zombis con palabras: a qué son débiles y qué les pasa",
-  "Normal más duro: zombis con más vida, daño y velocidad, y menos botín",
-  "Los zombis sueltan bolsa solo un 5% de las veces, y los mods de minijefes salen menos",
-  "Los encargos fáciles ya no te mandan a edificios de varias plantas",
-  "Las misiones de aguantar noches rojas corren aparte y no frenan la historia",
-  "Los terrones al cavar ya no saltan a la pantalla"
+  "Los 22 edificios grandes, rehechos por dentro: habitaciones con sentido, puertas en su sitio y el doble de muebles",
+  "30 muebles nuevos: pizarras, literas, recepciones, consolas, maquinaria, camas de hotel y más",
+  "Lo que ya has registrado se ve abierto o vacío",
+  "El generador suena, da luz y las oleadas salen dentro del edificio",
+  "Flecha con nombre y planta para lo que buscas en los encargos, visible a través de paredes",
+  "Seis mods nuevos: cuatro para herramientas y dos para vehículos",
+  "En el suelo hay montoncitos de ramas y piedras; los troncos se cortan con el hacha",
+  "Las cabezas salen con menos fuerza y ruedan mucho menos",
+  "El Segador, más duro"
  ],
  "archivos": [
   {
@@ -20,9 +20,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-34f73e51a09e.pck.gz",
-   "size": 70575833,
-   "sha256": "34f73e51a09e875b91dbab6d923f7186b6e1db0236c3aa381f3ddd55adc35c29"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-c86409b9d266.pck.gz",
+   "size": 71275903,
+   "sha256": "c86409b9d266eab7947f7a189f27a4178fae1e75100dd25e7413aae031f111c4"
   }
  ],
  "lanzador": {
