@@ -1,13 +1,8 @@
 {
- "version": "0.27.0",
+ "version": "0.27.1",
  "notas": [
-  "Bestiario en la J: cada bicho con su vida, su punto débil y todo lo que puede soltar con su porcentaje. Con la L abres la ficha del que estás mirando",
-  "Buscados y jefes: el arma y el mod ya no salen seguros la primera vez. Van con porcentaje, que sube cada vez que no te toca, y cada jugador tira por su cuenta",
-  "Hordas y edificios grandes mucho más ligeros: lo que tapan paredes y suelos ya no se dibuja, y los zombis lejanos cuestan menos",
-  "Ajuste nuevo: Mantener la fluidez en las hordas. Si los FPS caen, baja solo lo que menos se nota y luego lo vuelve a subir",
-  "Se sube de nivel y de oficio más despacio, y hay menos botín en casas y contenedores",
-  "En nieve y desierto, los encargos fáciles ya no te mandan a edificios grandes",
-  "Arreglado un error al señalar un mod de herramienta"
+  "Texturas con detalle: veta en la madera, lascas en la piedra, manchas en las paredes y trama en la ropa. Se quita en Ajustes, y en calidad baja no se usa",
+  "Pantalla de ajustes ordenada en dos columnas"
  ],
  "archivos": [
   {
@@ -18,9 +13,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-a168844ab04c.pck.gz",
-   "size": 73477185,
-   "sha256": "a168844ab04caac0ee887b8e807f57809e3cf9e14977bb08c61acfc55a91ac32"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-f878b2c4e6f6.pck.gz",
+   "size": 73867316,
+   "sha256": "f878b2c4e6f6f5158090a627d76cf3c8c2aeab20a029fc249dc35c7512bd3e31"
   }
  ],
  "lanzador": {
