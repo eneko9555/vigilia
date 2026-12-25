@@ -1,12 +1,13 @@
 {
- "version": "0.18.0",
+ "version": "0.19.0",
  "notas": [
-  "Habilidades nuevas: seis estilos de juego (Carnicero, Demoledor, Pistolero, Cazador, Ingeniero, Superviviente), 54 habilidades y una maestría por estilo. Tus puntos se te devuelven para que elijas otra vez",
-  "Ocho equipos completos de cuatro piezas: con dos hay ventaja, con las cuatro cambia cómo juegas. Se consiguen con insignias de minijefes, jefes y mazmorras",
-  "Las estaciones suben a nivel II y III desde su propia pantalla: abren recetas, van más rápido y lo que haces sale con mejor calidad",
-  "Armas nuevas: cuchilla de carnicero, maza de púas, lanza, arco compuesto, clavadora, carabina y torreta para la base. Las de nivel III llegan con la nieve y el desierto",
-  "Heridas que sangran, zombis congelados, veneno y aturdidos: se ven y funcionan en coop",
-  "Los oficios tienen su propia pestaña en el cuaderno"
+  "La nieve ya es un bioma completo: la Estación Alba, con Irene, Goyo, Elvira y Pelayo, sus tiendas, 15 misiones propias y sus encargos",
+  "Zombis nuevos del norte: helados, escaladores que trepan muros, abominables que lanzan nieve y manadas de lobos",
+  "Tres minijefes: La Loba, El Electricista y El Montañero. Y en el glaciar, si soplas el cuerno, El Coloso de Hielo",
+  "Tres mazmorras: la cueva de hielo, el laboratorio Alba y el túnel del tren",
+  "Estación de esquí, observatorio, hotel, repetidor y más sitios para explorar, con renos, osos y liebres",
+  "Vetas y rocas de criolita y titanio",
+  "Se acaban los tirones al alejarte de una zona"
  ],
  "archivos": [
   {
@@ -17,9 +18,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-2c80e0c7bf11.pck.gz",
-   "size": 50862859,
-   "sha256": "2c80e0c7bf116e50b5fb762a1194638e19744abd7cadfea36732e9bd56cb07b1"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-7eaed0c61025.pck.gz",
+   "size": 69251364,
+   "sha256": "7eaed0c61025af0425c5450a0e87d3539fc70b7b8bc69bde6ba95f4d1e602637"
   }
  ],
  "lanzador": {
