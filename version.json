@@ -1,10 +1,9 @@
 {
- "version": "0.15.0",
+ "version": "0.16.0",
  "notas": [
-  "Gráficos: hierba tupida que se mueve y recibe sombra, sombras de nubes, rayos de sol, destellos en el agua, polen y bruma al amanecer",
-  "Los dos protagonistas rehechos: parka con capucha, arnés, mochila cargada y cara nueva. La ropa se cambia bien al ponerte armadura",
-  "Los personajes parpadean, respiran, se inclinan al correr y los del refugio te saludan y tienen sus manías",
-  "A los zombis se les quedan las heridas de tus golpes"
+  "Portón de garaje para tu base: júntalos del tamaño que quieras, se abren todos a la vez con la E o con el claxon (H) desde el vehículo",
+  "La hierba nueva ya no da tirones al andar",
+  "Tiempos de fabricación de las piezas de vehículos"
  ],
  "archivos": [
   {
@@ -15,9 +14,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-fe0841c20fa8.pck.gz",
-   "size": 42270044,
-   "sha256": "fe0841c20fa8143d7737068d676fe1ff89a92054d0dd2a69b4162c9bef74c1e3"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-6084217cf16a.pck.gz",
+   "size": 42342746,
+   "sha256": "6084217cf16a13d871d4126dd1c7e9b587a266f440ac710f87224216b3c3a71c"
   }
  ],
  "lanzador": {
