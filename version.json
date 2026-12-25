@@ -1,9 +1,9 @@
 {
- "version": "0.16.0",
+ "version": "0.16.1",
  "notas": [
-  "Portón de garaje para tu base: júntalos del tamaño que quieras, se abren todos a la vez con la E o con el claxon (H) desde el vehículo",
-  "La hierba nueva ya no da tirones al andar",
-  "Tiempos de fabricación de las piezas de vehículos"
+  "Las nubes de polvo y humo se reutilizan: menos tirones en peleas grandes y un posible cierre inesperado menos",
+  "El tablón de encargos se lee mejor",
+  "Golpear cosas del mundo ya no puede dar error"
  ],
  "archivos": [
   {
@@ -14,9 +14,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-6084217cf16a.pck.gz",
-   "size": 42342746,
-   "sha256": "6084217cf16a13d871d4126dd1c7e9b587a266f440ac710f87224216b3c3a71c"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-494bdfcdf851.pck.gz",
+   "size": 42346579,
+   "sha256": "494bdfcdf8510c1ef1259e4896b149155659beeabb6f9009da77267f19f2bf12"
   }
  ],
  "lanzador": {
