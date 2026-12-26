@@ -1,17 +1,18 @@
 {
- "version": "0.30.0",
+ "version": "0.31.0",
  "notas": [
-  "El fuego se gasta: echa madera o carbón y enciende la hoguera y la chimenea. Cocina y forja también piden leña",
-  "Puerta de garaje nueva: se coloca entera, se adapta al hueco y sube por guías",
-  "Antes de poner una pieza se ve su forma, su casilla y una flecha con el frente",
-  "Vigas desde el centro del bloque; con Z cambias la altura",
-  "Setas que se cogen y se asan",
-  "Muchas más piedras y ramas, y vuelven a salir a los dos días",
-  "Tu cama sale en el mapa y en el minimapa",
-  "La linterna ya no hace sombras raras con tu cuerpo",
-  "Los árboles finos se talan más fácil",
-  "Las luces del refugio, con sus postes",
-  "Las piedras y ramas del suelo ya no estorban al construir"
+  "Tejados completos: elige la forma con Z y se adaptan a tu casa, con pilares y lados cerrados",
+  "Puertas dobles y triples (Z), y garaje que se enrolla sin raíles hacia dentro",
+  "Cerdos y vacas sueltos por el campo: dales de comer, échales la cuerda y te siguen hasta el comedero",
+  "Encender la hoguera pide sacar chispas a tiempo; con una antorcha al lado prende directa",
+  "Los animales ya no atraviesan vallas ni muros",
+  "De noche los zombis corren bastante más cuando te ven",
+  "Oficios: pulsa uno y mira nivel a nivel todo lo que desbloquea",
+  "Mochila y cofres: botón Ordenar, cofres marcados por tipo y bloquear objetos con la rueda",
+  "Un plano siempre se puede leer",
+  "Minijefes: persiguen menos, no desaparecen peleando y su barra sale arriba en el centro",
+  "Se apunta con el arco en primera persona, y manos en la escalera de mano",
+  "Llueve fuera aunque estés bajo techo, más ciervos, menos setas y bayas, y caza distinta en cada zona"
  ],
  "archivos": [
   {
@@ -22,9 +23,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-665d703810fd.pck.gz",
-   "size": 95756567,
-   "sha256": "665d703810fd4605fae1ce3c2b2fbbab72c846088e1d19a507b30aa6b762e5a7"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-b1a04712e6e5.pck.gz",
+   "size": 96848845,
+   "sha256": "b1a04712e6e5f78e384845f0aaa7aa5ca5465b007abf36fb2bcf018ed177a2ca"
   }
  ],
  "lanzador": {
