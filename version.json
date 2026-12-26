@@ -1,19 +1,17 @@
 {
- "version": "0.29.0",
+ "version": "0.30.0",
  "notas": [
-  "Muebles para tu base y confort: con techo y fuego cerca, descansas y recuperas mejor",
-  "Puertas nuevas: reja, ventana, corredera y blindada",
-  "Tejados nuevos: esquina interior, cumbrera y remate. Tejados y barrotes salen antes",
-  "En Construir se ven todas las piezas; en gris, las que aún no sabes hacer",
-  "Z pone la pieza boca abajo, y en pantalla sale qué hace cada tecla",
-  "Si no puedes poner una pieza, te dice por qué",
-  "Panel pequeño del grupo: foto, nivel, vida, aguante y efectos de tus amigos",
-  "Tocones: arráncalos con la E o deja que el árbol vuelva a crecer a los 6 días",
-  "Algodón: sale en los arbustos y en tu huerto, y se teje en tela",
-  "Cama: si caes, despiertas en ella",
-  "La música suena igual y a la vez para todo el grupo",
-  "Ya no se ve el vacío al cavar",
-  "No se construye a menos de 60 metros de un refugio"
+  "El fuego se gasta: echa madera o carbón y enciende la hoguera y la chimenea. Cocina y forja también piden leña",
+  "Puerta de garaje nueva: se coloca entera, se adapta al hueco y sube por guías",
+  "Antes de poner una pieza se ve su forma, su casilla y una flecha con el frente",
+  "Vigas desde el centro del bloque; con Z cambias la altura",
+  "Setas que se cogen y se asan",
+  "Muchas más piedras y ramas, y vuelven a salir a los dos días",
+  "Tu cama sale en el mapa y en el minimapa",
+  "La linterna ya no hace sombras raras con tu cuerpo",
+  "Los árboles finos se talan más fácil",
+  "Las luces del refugio, con sus postes",
+  "Las piedras y ramas del suelo ya no estorban al construir"
  ],
  "archivos": [
   {
@@ -24,9 +22,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-39fcdf08eb81.pck.gz",
-   "size": 95614449,
-   "sha256": "39fcdf08eb81f9e46083a140e181a3c2b9dcf9f980aa35a162d6591c1bdef9c2"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-665d703810fd.pck.gz",
+   "size": 95756567,
+   "sha256": "665d703810fd4605fae1ce3c2b2fbbab72c846088e1d19a507b30aa6b762e5a7"
   }
  ],
  "lanzador": {
