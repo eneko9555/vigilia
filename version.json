@@ -1,13 +1,8 @@
 {
- "version": "0.28.0",
+ "version": "0.28.1",
  "notas": [
-  "Música propia para cada momento: calma, noche, peligro, horda, refugio, jefes, nieve y desierto. Se regula en Ajustes.",
-  "Cinco sucesos nuevos por el mundo y los de antes repasados. Ahora en los tres biomas y cada 20-35 minutos.",
-  "Cofres, cajas, bidones y demás se ven abiertos de verdad al registrarlos.",
-  "Bajo tierra no llueve, no descubres lo de arriba y no te salen los jefes de la superficie.",
-  "Las trampas ya no piden plano, solo nivel de Construir. Los planos son mejoras para el grupo.",
-  "Arreglado: si a tu amigo le tardaba en cargar, se quedaba sin entrar en la partida.",
-  "De noche los zombis salen con más nivel."
+  "Los sucesos ya no caen encima de rocas ni árboles.",
+  "Todo lo de la 0.28: música propia, cinco sucesos nuevos, cofres bien abiertos, bajo tierra arreglado y trampas sin plano."
  ],
  "archivos": [
   {
@@ -18,9 +13,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-27335cfcb04e.pck.gz",
-   "size": 94499513,
-   "sha256": "27335cfcb04ec54bb8b8cc55cfcaac1d02ce5ef0e0c5acbb55168d0393b3f57b"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-94fd58bdf241.pck.gz",
+   "size": 94494949,
+   "sha256": "94fd58bdf24128001d6c15bbdf5bea0e398bd0169ef9b17c07653998ef6a284d"
   }
  ],
  "lanzador": {
