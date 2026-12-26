@@ -1,18 +1,16 @@
 {
- "version": "0.31.0",
+ "version": "0.32.0",
  "notas": [
-  "Tejados completos: elige la forma con Z y se adaptan a tu casa, con pilares y lados cerrados",
-  "Puertas dobles y triples (Z), y garaje que se enrolla sin raíles hacia dentro",
-  "Cerdos y vacas sueltos por el campo: dales de comer, échales la cuerda y te siguen hasta el comedero",
-  "Encender la hoguera pide sacar chispas a tiempo; con una antorcha al lado prende directa",
-  "Los animales ya no atraviesan vallas ni muros",
-  "De noche los zombis corren bastante más cuando te ven",
-  "Oficios: pulsa uno y mira nivel a nivel todo lo que desbloquea",
-  "Mochila y cofres: botón Ordenar, cofres marcados por tipo y bloquear objetos con la rueda",
-  "Un plano siempre se puede leer",
-  "Minijefes: persiguen menos, no desaparecen peleando y su barra sale arriba en el centro",
-  "Se apunta con el arco en primera persona, y manos en la escalera de mano",
-  "Llueve fuera aunque estés bajo techo, más ciervos, menos setas y bayas, y caza distinta en cada zona"
+  "Casas enteras en el martillo: 7 tamaños, se rellenan con materiales y se levantan solas",
+  "Ayudantes que se mueven: el guardia ronda, el recolector tala y pica, el mecánico va a lo roto",
+  "Mejora de ayudantes: niveles 1 a 10, elecciones en 3, 6 y 10 y entrenamiento con vales",
+  "Tejas nuevas con remates en los bordes",
+  "Recolector de agua (Construir 16) y agua del ayudante desde el nivel 4",
+  "Todo lo de fuego se enciende con su minijuego: chimenea, cocina y forja también",
+  "Tu mochila al morir se distingue de una bolsa normal y sale marcada en el mapa",
+  "Las hordas usan tu rampa si llega hasta ti, en vez de pegar a los pilares",
+  "Los zombis sueltan bolsa menos veces",
+  "Gallinas y vacas también crían en pareja"
  ],
  "archivos": [
   {
@@ -23,9 +21,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-b1a04712e6e5.pck.gz",
-   "size": 96848845,
-   "sha256": "b1a04712e6e5f78e384845f0aaa7aa5ca5465b007abf36fb2bcf018ed177a2ca"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-e9ceb1e626fb.pck.gz",
+   "size": 97289489,
+   "sha256": "e9ceb1e626fbc90a24ca0e4d6ebf4c4d0f7ba8ab1c0bd5dbd7a46513e5303b0a"
   }
  ],
  "lanzador": {
