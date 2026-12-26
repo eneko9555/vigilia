@@ -1,16 +1,12 @@
 {
- "version": "0.32.0",
+ "version": "0.32.1",
  "notas": [
-  "Casas enteras en el martillo: 7 tamaños, se rellenan con materiales y se levantan solas",
-  "Ayudantes que se mueven: el guardia ronda, el recolector tala y pica, el mecánico va a lo roto",
-  "Mejora de ayudantes: niveles 1 a 10, elecciones en 3, 6 y 10 y entrenamiento con vales",
-  "Tejas nuevas con remates en los bordes",
-  "Recolector de agua (Construir 16) y agua del ayudante desde el nivel 4",
-  "Todo lo de fuego se enciende con su minijuego: chimenea, cocina y forja también",
-  "Tu mochila al morir se distingue de una bolsa normal y sale marcada en el mapa",
-  "Las hordas usan tu rampa si llega hasta ti, en vez de pegar a los pilares",
-  "Los zombis sueltan bolsa menos veces",
-  "Gallinas y vacas también crían en pareja"
+  "El mecánico repara de verdad: medio minuto por pieza, también piedra, hierro y acero, y de paso las de al lado",
+  "La vaca y el cerdo que dejes junto a un comedero entran solos en el corral",
+  "Ordeña a la vaca con la E. El cerdo saca setas aunque esté solo",
+  "Al mirar a un animal o al comedero ves cuánto falta y si tienen comida",
+  "Los animales comen también de los comederos de al lado",
+  "Se puede usar la E con un animal aunque haya un muro detrás"
  ],
  "archivos": [
   {
@@ -21,9 +17,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-e9ceb1e626fb.pck.gz",
-   "size": 97289489,
-   "sha256": "e9ceb1e626fbc90a24ca0e4d6ebf4c4d0f7ba8ab1c0bd5dbd7a46513e5303b0a"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-faec60930cc3.pck.gz",
+   "size": 97294858,
+   "sha256": "faec60930cc31da8c10cfffd625cd0e9857630295f36ce87cb873b2e6eb41d9e"
   }
  ],
  "lanzador": {
