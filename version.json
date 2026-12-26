@@ -1,12 +1,8 @@
 {
- "version": "0.32.1",
+ "version": "0.32.2",
  "notas": [
-  "El mecánico repara de verdad: medio minuto por pieza, también piedra, hierro y acero, y de paso las de al lado",
-  "La vaca y el cerdo que dejes junto a un comedero entran solos en el corral",
-  "Ordeña a la vaca con la E. El cerdo saca setas aunque esté solo",
-  "Al mirar a un animal o al comedero ves cuánto falta y si tienen comida",
-  "Los animales comen también de los comederos de al lado",
-  "Se puede usar la E con un animal aunque haya un muro detrás"
+  "Ayudantes con más alcance: el guardia dispara a 32 metros y ronda una base el doble de grande, el mecánico repara a 26",
+  "Con su mejora de nivel 3 llegan a 42 y 40 metros"
  ],
  "archivos": [
   {
@@ -17,9 +13,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-faec60930cc3.pck.gz",
-   "size": 97294858,
-   "sha256": "faec60930cc31da8c10cfffd625cd0e9857630295f36ce87cb873b2e6eb41d9e"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-843a67cc96f4.pck.gz",
+   "size": 97295198,
+   "sha256": "843a67cc96f41853e35d0f66e403316da5da0f9feb0dde0f092cb98f254b3e36"
   }
  ],
  "lanzador": {
