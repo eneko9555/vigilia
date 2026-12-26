@@ -1,8 +1,19 @@
 {
- "version": "0.28.1",
+ "version": "0.29.0",
  "notas": [
-  "Los sucesos ya no caen encima de rocas ni árboles.",
-  "Todo lo de la 0.28: música propia, cinco sucesos nuevos, cofres bien abiertos, bajo tierra arreglado y trampas sin plano."
+  "Muebles para tu base y confort: con techo y fuego cerca, descansas y recuperas mejor",
+  "Puertas nuevas: reja, ventana, corredera y blindada",
+  "Tejados nuevos: esquina interior, cumbrera y remate. Tejados y barrotes salen antes",
+  "En Construir se ven todas las piezas; en gris, las que aún no sabes hacer",
+  "Z pone la pieza boca abajo, y en pantalla sale qué hace cada tecla",
+  "Si no puedes poner una pieza, te dice por qué",
+  "Panel pequeño del grupo: foto, nivel, vida, aguante y efectos de tus amigos",
+  "Tocones: arráncalos con la E o deja que el árbol vuelva a crecer a los 6 días",
+  "Algodón: sale en los arbustos y en tu huerto, y se teje en tela",
+  "Cama: si caes, despiertas en ella",
+  "La música suena igual y a la vez para todo el grupo",
+  "Ya no se ve el vacío al cavar",
+  "No se construye a menos de 60 metros de un refugio"
  ],
  "archivos": [
   {
@@ -13,9 +24,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-94fd58bdf241.pck.gz",
-   "size": 94494949,
-   "sha256": "94fd58bdf24128001d6c15bbdf5bea0e398bd0169ef9b17c07653998ef6a284d"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-39fcdf08eb81.pck.gz",
+   "size": 95614449,
+   "sha256": "39fcdf08eb81f9e46083a140e181a3c2b9dcf9f980aa35a162d6591c1bdef9c2"
   }
  ],
  "lanzador": {
