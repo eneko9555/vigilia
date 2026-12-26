@@ -1,8 +1,10 @@
 {
- "version": "0.27.1",
+ "version": "0.27.2",
  "notas": [
-  "Texturas con detalle: veta en la madera, lascas en la piedra, manchas en las paredes y trama en la ropa. Se quita en Ajustes, y en calidad baja no se usa",
-  "Pantalla de ajustes ordenada en dos columnas"
+  "Mucho más fluido: se dibuja entre un 25 y un 40 % menos y se ve igual",
+  "Hordas: mover a cada zombi cuesta unas cinco veces menos y hay muchos menos tirones cuando rompen tu base",
+  "Edificios altos: solo se dibuja con todo el detalle la planta en la que estás y las de al lado",
+  "Viajar rápido o en vehículo da muchos menos tirones"
  ],
  "archivos": [
   {
@@ -13,9 +15,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-f878b2c4e6f6.pck.gz",
-   "size": 73867316,
-   "sha256": "f878b2c4e6f6f5158090a627d76cf3c8c2aeab20a029fc249dc35c7512bd3e31"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-f509b43c077b.pck.gz",
+   "size": 73856806,
+   "sha256": "f509b43c077bc7014b0f19d8eef99869be85d19bcc582ff9537c705af6a26609"
   }
  ],
  "lanzador": {
