@@ -1,8 +1,12 @@
 {
- "version": "0.32.2",
+ "version": "0.33.0",
  "notas": [
-  "Ayudantes con más alcance: el guardia dispara a 32 metros y ronda una base el doble de grande, el mecánico repara a 26",
-  "Con su mejora de nivel 3 llegan a 42 y 40 metros"
+  "Jefes y minijefes: animaciones de ataque nuevas, de cuerpo entero y con estela",
+  "Habilidades de la X rehechas: torbellino de tres pasadas, terremoto con salto, grito, humo, señuelo y tormenta",
+  "Golpe cargado de todas las armas: coge fuerza, golpea con todo el cuerpo y frena con peso",
+  "Jefes mucho más duros: hasta cuatro veces más vida, pegan más y descansan menos",
+  "Barra del jefe más pequeña",
+  "Arreglado: mantener R quita una obra a medias"
  ],
  "archivos": [
   {
@@ -13,9 +17,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-843a67cc96f4.pck.gz",
-   "size": 97295198,
-   "sha256": "843a67cc96f41853e35d0f66e403316da5da0f9feb0dde0f092cb98f254b3e36"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-94a4a73a7ea4.pck.gz",
+   "size": 97306219,
+   "sha256": "94a4a73a7ea48c5ca679c4a78b9d74dae8b25b24d6da28edf6974e25ff20a164"
   }
  ],
  "lanzador": {
