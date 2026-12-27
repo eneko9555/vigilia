@@ -1,11 +1,7 @@
 {
- "version": "0.36.1",
+ "version": "0.36.2",
  "notas": [
-  "Armas equilibradas: la pistola baja, y suben arcos, ballestas, escopeta, rifle, revólver, bate y mazo",
-  "Corte y golpe hacen un daño parecido con su rama a tope",
-  "Niveles y oficios suben más despacio a partir del principio",
-  "Del nivel 30 en adelante, los zombis del mapa también suben con vosotros",
-  "Trampas, torretas y bombas ganan daño con tu nivel"
+  "Los coches desguazados vuelven a aparecer a los 20 días"
  ],
  "archivos": [
   {
@@ -16,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-7ba1f58bc723.pck.gz",
-   "size": 98023042,
-   "sha256": "7ba1f58bc723b8750c3fbae706d1eeca49f0ef61988264af675dc5a72e277ea2"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-95b7abe100a3.pck.gz",
+   "size": 98027106,
+   "sha256": "95b7abe100a3807526b10ebf148fbb8b194760d8fc2846fcf4f89cb58f77b054"
   }
  ],
  "lanzador": {
