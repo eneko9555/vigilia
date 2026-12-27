@@ -1,12 +1,12 @@
 {
- "version": "0.34.0",
+ "version": "0.35.0",
  "notas": [
-  "Edificios grandes rehechos enteros: el almacén, el hospital, la escuela o el centro comercial ya no se parecen en nada",
-  "Más de 20 sitios nuevos y grandes: hipermercado, cine, polideportivo, cárcel nueva, aeródromo, polígono, poblado del Oeste, urbanización, palacio de hielo...",
-  "Todas las casas de los pueblos son más grandes, con pasillos anchos y techos altos",
-  "Tres de cada cuatro sitios pequeños del mapa ahora son grandes",
-  "Si tienes la base en una casa o edificio, ese se queda como estaba",
-  "Los zombis ya no se quedan atascados dentro de las casas"
+  "Hazañas: 38 retos de cinco grados que duran toda la partida. Dan daño contra cada bicho, oficios más rápidos y puntos de General",
+  "Los planos pasan de 16 a 33, y casi todos tienen tres grados. Los grados altos cuestan dos planos",
+  "Los planos salen mucho menos: la noche roja da uno para el grupo, y las tiendas uno cada tres días",
+  "Oficios y niveles suben un poco más despacio",
+  "Lo que ya habías matado y hecho cuenta para las hazañas",
+  "Los zombis salen de las casas aunque se encierren"
  ],
  "archivos": [
   {
@@ -17,9 +17,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-b21d3d5aa976.pck.gz",
-   "size": 97978055,
-   "sha256": "b21d3d5aa9761596e230d70d8904145e2e88f02fc04aa3b2fa5751ac2d51d24f"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-7a31b27f421c.pck.gz",
+   "size": 97996642,
+   "sha256": "7a31b27f421c863b8f502e5f0571e071d7d9c67e8a448274b9a4242ca62721b5"
   }
  ],
  "lanzador": {
