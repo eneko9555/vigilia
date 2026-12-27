@@ -1,9 +1,11 @@
 {
- "version": "0.40.1",
+ "version": "0.41.0",
  "notas": [
-  "Arreglado: el juego se cerraba al pulsar Ctrl + U después de haber abierto los Ajustes",
-  "Las salas grandes ya no son todo el mismo mueble en filas: hay zonas distintas y menos cabinas en los baños",
-  "Las luces del refugio vuelven a dar sombra de noche"
+  "Cinco trampas nuevas: cepo, placa de resorte, placa eléctrica, tronco colgante y brea",
+  "Los zombis se duelen de verdad: pinchos, alambre, cuchillas, fuego y descargas, cada uno con su gesto",
+  "Caídas: agitan brazos y piernas, se hacen daño y, si es alto, se estampan",
+  "Mucho mejor rendimiento dentro de la base, sobre todo de noche",
+  "Arreglados los tejados del pueblo y la casa abandonada"
  ],
  "archivos": [
   {
@@ -14,9 +16,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-4c6dc75c73f3.pck.gz",
-   "size": 82827139,
-   "sha256": "4c6dc75c73f3274bcd3a84f5300f90e0e20681bc3e4fd56f03b51890b9ae2663"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-f0113eb51685.pck.gz",
+   "size": 82998801,
+   "sha256": "f0113eb51685bc211b87bdd6dc14fa07220c34688d420cfe2bf82d4d1df64272"
   }
  ],
  "lanzador": {
