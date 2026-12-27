@@ -1,10 +1,16 @@
 {
- "version": "0.36.3",
+ "version": "0.36.4",
  "notas": [
-  "Los golpes de los zombis se notan: la cámara, el cuerpo, el sonido y la pantalla responden al lado del que vienen",
-  "Botiquines, vendas, comida y bebida hacen efecto poco a poco",
-  "Las paredes ya tapan la luz de antorchas, hogueras y lámparas",
-  "La cama que colocas pasa a ser la tuya, y si no tienes despiertas en la del grupo"
+  "Tejados planos, con peto o con vuelo, sueltos o completos",
+  "Tejados, suelos y rampas se pegan solos a la pieza de al lado con su misma inclinación",
+  "Con la Z las piezas se ponen boca abajo o tumbadas de lado",
+  "Humo en hogueras, chimeneas, cocinas y forjas, con tubo en el tejado",
+  "Los troncos caídos ruedan y se apoyan de verdad",
+  "Las puertas dobles y triples se quitan enteras",
+  "Al apuntar, los zombis solo enseñan una barrita",
+  "La lluvia riega los huertos sin techo",
+  "Página de Equipos en la J",
+  "Arreglado el parpadeo del alero y el golpe suelto al acabar los minijuegos"
  ],
  "archivos": [
   {
@@ -15,9 +21,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-360f0a68de4e.pck.gz",
-   "size": 98032207,
-   "sha256": "360f0a68de4e503765c3919dbd08fd231cfabfdc0ff9e7eecb3a50365def18b3"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-d31b4191f1f9.pck.gz",
+   "size": 98136174,
+   "sha256": "d31b4191f1f9cc01b94cb978ffe9d2eb03fb789a3517eb33426b8284d7f43df9"
   }
  ],
  "lanzador": {
