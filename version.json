@@ -1,7 +1,10 @@
 {
- "version": "0.36.2",
+ "version": "0.36.3",
  "notas": [
-  "Los coches desguazados vuelven a aparecer a los 20 días"
+  "Los golpes de los zombis se notan: la cámara, el cuerpo, el sonido y la pantalla responden al lado del que vienen",
+  "Botiquines, vendas, comida y bebida hacen efecto poco a poco",
+  "Las paredes ya tapan la luz de antorchas, hogueras y lámparas",
+  "La cama que colocas pasa a ser la tuya, y si no tienes despiertas en la del grupo"
  ],
  "archivos": [
   {
@@ -12,9 +15,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-95b7abe100a3.pck.gz",
-   "size": 98027106,
-   "sha256": "95b7abe100a3807526b10ebf148fbb8b194760d8fc2846fcf4f89cb58f77b054"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-360f0a68de4e.pck.gz",
+   "size": 98032207,
+   "sha256": "360f0a68de4e503765c3919dbd08fd231cfabfdc0ff9e7eecb3a50365def18b3"
   }
  ],
  "lanzador": {
