@@ -1,11 +1,10 @@
 {
- "version": "0.41.1",
+ "version": "0.42.0",
  "notas": [
-  "Más rendimiento: el suelo, las grietas de los muros y las sombras del bosque cuestan mucho menos",
-  "Los muros de tu base se ven con detalle desde más lejos y aun así pesan menos",
-  "Menos tirones al pasar de una zona a otra",
-  "Si vas justo de gráfica, baja la resolución sin que casi se note",
-  "Nuevo en la pausa: prueba de rendimiento, un minuto y te dice qué frena tu PC"
+  "Más FPS sin perder calidad: árboles, hierba y suelo gastan casi la mitad de gráfica y se ven igual",
+  "Refugios con vida: vecinos que cocinan, barren, cargan, cuidan el huerto y las gallinas, venden, charlan y se sientan al fuego por la noche con guitarra",
+  "Refugios decorados: puestos, toldos, banderines, mesas, tendales y cocina",
+  "Calidad Ultra nueva para gráficas potentes: niebla con rayos de sol, luz rebotada, reflejos en el agua y más distancia"
  ],
  "archivos": [
   {
@@ -16,9 +15,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-ae7170643bff.pck.gz",
-   "size": 84640114,
-   "sha256": "ae7170643bff6f87844d4f8d907a9010553d6633f0f4a14f4237ff332be8e0e2"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-4358fb01aaa9.pck.gz",
+   "size": 89527923,
+   "sha256": "4358fb01aaa97a32ed9b37a7c59b7d77013603a714da3b5a36807c6dc9b8f9d5"
   }
  ],
  "lanzador": {
