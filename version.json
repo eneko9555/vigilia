@@ -1,16 +1,16 @@
 {
- "version": "0.36.4",
+ "version": "0.37.0",
  "notas": [
-  "Tejados planos, con peto o con vuelo, sueltos o completos",
-  "Tejados, suelos y rampas se pegan solos a la pieza de al lado con su misma inclinación",
-  "Con la Z las piezas se ponen boca abajo o tumbadas de lado",
-  "Humo en hogueras, chimeneas, cocinas y forjas, con tubo en el tejado",
-  "Los troncos caídos ruedan y se apoyan de verdad",
-  "Las puertas dobles y triples se quitan enteras",
-  "Al apuntar, los zombis solo enseñan una barrita",
-  "La lluvia riega los huertos sin techo",
-  "Página de Equipos en la J",
-  "Arreglado el parpadeo del alero y el golpe suelto al acabar los minijuegos"
+  "Edificios rehechos como mini mazmorras: pasillos hundidos, puertas tapiadas y escaleras de mano que te obligan a buscar el camino",
+  "Una sola sala final con los cofres: fuerza la cerradura y aguanta las oleadas. Más zombis cuanto más difícil el sitio y más seáis",
+  "Se acabaron los cientos de cajas: pocos muebles guardan algo y los que sí, brillan al acercarte",
+  "Hambre y sed: se ven, se oyen y te quitan fuerza antes de matarte",
+  "Los bloques aguantan casi el doble, también los que ya tenías puestos",
+  "Los zombis suben por tu rampa y tus trampas en vez de quedarse abajo",
+  "Al disparar junto a un muro ya no le das al muro",
+  "Árboles y rocas que se quedaban a 0 de vida en coop, arreglado",
+  "Más FPS cerca de tus construcciones",
+  "Ojo de rastreador: solo los 8 más cercanos de tu planta"
  ],
  "archivos": [
   {
@@ -21,9 +21,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-d31b4191f1f9.pck.gz",
-   "size": 98136174,
-   "sha256": "d31b4191f1f9cc01b94cb978ffe9d2eb03fb789a3517eb33426b8284d7f43df9"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-b062dc09cc75.pck.gz",
+   "size": 98753213,
+   "sha256": "b062dc09cc7599fe8c645679b51d1871663988ff003dc67278962193d80635e7"
   }
  ],
  "lanzador": {
