@@ -1,12 +1,9 @@
 {
- "version": "0.40.0",
+ "version": "0.40.1",
  "notas": [
-  "Huerto nuevo: E planta y mantener E elige entre diez cultivos. Al mirarlo ves cuánto le falta, el agua, las estrellas y qué le pasa",
-  "Bancales de madera y piedra, macetero, mesa de invernadero, compostera con abono, aspersor y espantapájaros. Malas hierbas, bichos y cuervos",
-  "Tomate, zanahoria, trigo, pimiento y hierba medicinal. Y con ellos pan, ensalada, bocadillo, pisto e infusión",
-  "Murallas: empalizada, piedra con almenas, valla de espino y acero con pinchos. Un clic donde empieza y otro donde acaba",
-  "Doce conjuntos más, veinte en total, con piezas de nieve y de desierto. Sus ventajas crecen con la calidad",
-  "Once ríos y veintidós lagos. En una partida empezada no pasan por donde ya has construido"
+  "Arreglado: el juego se cerraba al pulsar Ctrl + U después de haber abierto los Ajustes",
+  "Las salas grandes ya no son todo el mismo mueble en filas: hay zonas distintas y menos cabinas en los baños",
+  "Las luces del refugio vuelven a dar sombra de noche"
  ],
  "archivos": [
   {
@@ -17,9 +14,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-d99093616f8c.pck.gz",
-   "size": 82813192,
-   "sha256": "d99093616f8c1aa1061ab58610b3777c593b73fa2c226926d2df4009648c2d6a"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-4c6dc75c73f3.pck.gz",
+   "size": 82827139,
+   "sha256": "4c6dc75c73f3274bcd3a84f5300f90e0e20681bc3e4fd56f03b51890b9ae2663"
   }
  ],
  "lanzador": {
