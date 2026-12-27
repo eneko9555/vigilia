@@ -1,11 +1,11 @@
 {
- "version": "0.36.0",
+ "version": "0.36.1",
  "notas": [
-  "Los coches dan menos piezas y los desguazados ya no vuelven a salir",
-  "Desguazar con la llave tiene su propia animación: encaja en la tuerca y tira",
-  "Dar de comer a la vaca o al cerdo: se gira, se acerca y come de tu mano",
-  "Habilidades: los primeros grados piden 1 punto, los siguientes 2 y el último 3. Lo aprendido se queda",
-  "Planos: un plano es una elección. Si sale uno que ya tenéis, sube de nivel. Salen algunos menos"
+  "Armas equilibradas: la pistola baja, y suben arcos, ballestas, escopeta, rifle, revólver, bate y mazo",
+  "Corte y golpe hacen un daño parecido con su rama a tope",
+  "Niveles y oficios suben más despacio a partir del principio",
+  "Del nivel 30 en adelante, los zombis del mapa también suben con vosotros",
+  "Trampas, torretas y bombas ganan daño con tu nivel"
  ],
  "archivos": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-ac98f07dce7e.pck.gz",
-   "size": 98035741,
-   "sha256": "ac98f07dce7e579ed095d23e517d084b958d363731ed7d2dbcad850954d78df2"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-7ba1f58bc723.pck.gz",
+   "size": 98023042,
+   "sha256": "7ba1f58bc723b8750c3fbae706d1eeca49f0ef61988264af675dc5a72e277ea2"
   }
  ],
  "lanzador": {
