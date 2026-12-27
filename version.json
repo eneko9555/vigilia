@@ -1,15 +1,12 @@
 {
- "version": "0.39.0",
+ "version": "0.40.0",
  "notas": [
-  "Nueve materiales para construir: madera, reforzada, piedra, ladrillo, hierro, hormigón, hormigón armado, acero y titanio. Cada uno con su aspecto",
-  "Hormigonera: cemento, arena, grava y agua. El hormigón tarda un día en secar del todo",
-  "Bajo tierra: arcilla, grava, arena, caliza, cobre y plomo. El mapa (M) dice cuánto hay en cada zona y a qué hondura",
-  "Balas de verdad con latón, plomo y pólvora, y seis tipos: caseras, perforantes, expansivas, incendiarias, heladas y explosivas. B cambia",
-  "Martillo de hierro, maza de obra (de nueve en nueve) y pistola de clavos: llegan más lejos",
-  "Al colocar, la pieza cae y se asienta. Al mejorar, el material nuevo sube con chispas",
-  "Lo Excelente, Insuperable y Legendario brilla, armas y armadura, y también lo ven tus amigos",
-  "Las listas se deslizan suaves y la barra se arrastra. Montones de hasta 1000",
-  "Tubo de chimenea por dentro hasta el tejado, y campana sobre la hoguera"
+  "Huerto nuevo: E planta y mantener E elige entre diez cultivos. Al mirarlo ves cuánto le falta, el agua, las estrellas y qué le pasa",
+  "Bancales de madera y piedra, macetero, mesa de invernadero, compostera con abono, aspersor y espantapájaros. Malas hierbas, bichos y cuervos",
+  "Tomate, zanahoria, trigo, pimiento y hierba medicinal. Y con ellos pan, ensalada, bocadillo, pisto e infusión",
+  "Murallas: empalizada, piedra con almenas, valla de espino y acero con pinchos. Un clic donde empieza y otro donde acaba",
+  "Doce conjuntos más, veinte en total, con piezas de nieve y de desierto. Sus ventajas crecen con la calidad",
+  "Once ríos y veintidós lagos. En una partida empezada no pasan por donde ya has construido"
  ],
  "archivos": [
   {
@@ -20,9 +17,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-b1a51637edee.pck.gz",
-   "size": 76712671,
-   "sha256": "b1a51637edee34af8a273de4f694472a7930cf5a58113b368833dce58a1f92e0"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-d99093616f8c.pck.gz",
+   "size": 82813192,
+   "sha256": "d99093616f8c1aa1061ab58610b3777c593b73fa2c226926d2df4009648c2d6a"
   }
  ],
  "lanzador": {
