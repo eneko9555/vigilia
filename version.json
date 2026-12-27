@@ -1,11 +1,11 @@
 {
- "version": "0.41.0",
+ "version": "0.41.1",
  "notas": [
-  "Cinco trampas nuevas: cepo, placa de resorte, placa eléctrica, tronco colgante y brea",
-  "Los zombis se duelen de verdad: pinchos, alambre, cuchillas, fuego y descargas, cada uno con su gesto",
-  "Caídas: agitan brazos y piernas, se hacen daño y, si es alto, se estampan",
-  "Mucho mejor rendimiento dentro de la base, sobre todo de noche",
-  "Arreglados los tejados del pueblo y la casa abandonada"
+  "Más rendimiento: el suelo, las grietas de los muros y las sombras del bosque cuestan mucho menos",
+  "Los muros de tu base se ven con detalle desde más lejos y aun así pesan menos",
+  "Menos tirones al pasar de una zona a otra",
+  "Si vas justo de gráfica, baja la resolución sin que casi se note",
+  "Nuevo en la pausa: prueba de rendimiento, un minuto y te dice qué frena tu PC"
  ],
  "archivos": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-f0113eb51685.pck.gz",
-   "size": 82998801,
-   "sha256": "f0113eb51685bc211b87bdd6dc14fa07220c34688d420cfe2bf82d4d1df64272"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-ae7170643bff.pck.gz",
+   "size": 84640114,
+   "sha256": "ae7170643bff6f87844d4f8d907a9010553d6633f0f4a14f4237ff332be8e0e2"
   }
  ],
  "lanzador": {
