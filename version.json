@@ -1,13 +1,15 @@
 {
- "version": "0.38.0",
+ "version": "0.39.0",
  "notas": [
-  "Gigante en la última oleada de cada noche roja: 4 cuerpos y 4 poderes, 16 distintos con nombre, sin repetir. Rompe muros, embiste, escupe o levanta muertos según cuál sea",
-  "Al matarlo: su cabeza para colgarla en casa, un mod seguro, vales y hierro para cada uno",
-  "Cofre final gigante con 5 niveles que se ven por tamaño y color, según el edificio. Se abre con minijuego de ganzúa y luego toca aguantar las oleadas",
-  "Sorpresas en todos los edificios: techo que cae, armario con zombi, alarma, apagón y alijos escondidos",
-  "Edificios mucho más decorados: billar, piano, recreativas, acuario, armaduras y más, y salas amuebladas",
-  "59 piezas de decoración nuevas para tu base, en el martillo",
-  "La descarga pesa casi la mitad"
+  "Nueve materiales para construir: madera, reforzada, piedra, ladrillo, hierro, hormigón, hormigón armado, acero y titanio. Cada uno con su aspecto",
+  "Hormigonera: cemento, arena, grava y agua. El hormigón tarda un día en secar del todo",
+  "Bajo tierra: arcilla, grava, arena, caliza, cobre y plomo. El mapa (M) dice cuánto hay en cada zona y a qué hondura",
+  "Balas de verdad con latón, plomo y pólvora, y seis tipos: caseras, perforantes, expansivas, incendiarias, heladas y explosivas. B cambia",
+  "Martillo de hierro, maza de obra (de nueve en nueve) y pistola de clavos: llegan más lejos",
+  "Al colocar, la pieza cae y se asienta. Al mejorar, el material nuevo sube con chispas",
+  "Lo Excelente, Insuperable y Legendario brilla, armas y armadura, y también lo ven tus amigos",
+  "Las listas se deslizan suaves y la barra se arrastra. Montones de hasta 1000",
+  "Tubo de chimenea por dentro hasta el tejado, y campana sobre la hoguera"
  ],
  "archivos": [
   {
@@ -18,9 +20,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-47d833b40aec.pck.gz",
-   "size": 74199581,
-   "sha256": "47d833b40aec4bdf9417d1081ec72a006c3ef0e8d726a71b3abdd38147950cb5"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-b1a51637edee.pck.gz",
+   "size": 76712671,
+   "sha256": "b1a51637edee34af8a273de4f694472a7930cf5a58113b368833dce58a1f92e0"
   }
  ],
  "lanzador": {
