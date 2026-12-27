@@ -1,12 +1,11 @@
 {
- "version": "0.35.0",
+ "version": "0.36.0",
  "notas": [
-  "Hazañas: 38 retos de cinco grados que duran toda la partida. Dan daño contra cada bicho, oficios más rápidos y puntos de General",
-  "Los planos pasan de 16 a 33, y casi todos tienen tres grados. Los grados altos cuestan dos planos",
-  "Los planos salen mucho menos: la noche roja da uno para el grupo, y las tiendas uno cada tres días",
-  "Oficios y niveles suben un poco más despacio",
-  "Lo que ya habías matado y hecho cuenta para las hazañas",
-  "Los zombis salen de las casas aunque se encierren"
+  "Los coches dan menos piezas y los desguazados ya no vuelven a salir",
+  "Desguazar con la llave tiene su propia animación: encaja en la tuerca y tira",
+  "Dar de comer a la vaca o al cerdo: se gira, se acerca y come de tu mano",
+  "Habilidades: los primeros grados piden 1 punto, los siguientes 2 y el último 3. Lo aprendido se queda",
+  "Planos: un plano es una elección. Si sale uno que ya tenéis, sube de nivel. Salen algunos menos"
  ],
  "archivos": [
   {
@@ -17,9 +16,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-7a31b27f421c.pck.gz",
-   "size": 97996642,
-   "sha256": "7a31b27f421c863b8f502e5f0571e071d7d9c67e8a448274b9a4242ca62721b5"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-ac98f07dce7e.pck.gz",
+   "size": 98035741,
+   "sha256": "ac98f07dce7e579ed095d23e517d084b958d363731ed7d2dbcad850954d78df2"
   }
  ],
  "lanzador": {
