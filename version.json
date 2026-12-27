@@ -1,12 +1,12 @@
 {
- "version": "0.33.0",
+ "version": "0.34.0",
  "notas": [
-  "Jefes y minijefes: animaciones de ataque nuevas, de cuerpo entero y con estela",
-  "Habilidades de la X rehechas: torbellino de tres pasadas, terremoto con salto, grito, humo, señuelo y tormenta",
-  "Golpe cargado de todas las armas: coge fuerza, golpea con todo el cuerpo y frena con peso",
-  "Jefes mucho más duros: hasta cuatro veces más vida, pegan más y descansan menos",
-  "Barra del jefe más pequeña",
-  "Arreglado: mantener R quita una obra a medias"
+  "Edificios grandes rehechos enteros: el almacén, el hospital, la escuela o el centro comercial ya no se parecen en nada",
+  "Más de 20 sitios nuevos y grandes: hipermercado, cine, polideportivo, cárcel nueva, aeródromo, polígono, poblado del Oeste, urbanización, palacio de hielo...",
+  "Todas las casas de los pueblos son más grandes, con pasillos anchos y techos altos",
+  "Tres de cada cuatro sitios pequeños del mapa ahora son grandes",
+  "Si tienes la base en una casa o edificio, ese se queda como estaba",
+  "Los zombis ya no se quedan atascados dentro de las casas"
  ],
  "archivos": [
   {
@@ -17,9 +17,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-94a4a73a7ea4.pck.gz",
-   "size": 97306219,
-   "sha256": "94a4a73a7ea48c5ca679c4a78b9d74dae8b25b24d6da28edf6974e25ff20a164"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-b21d3d5aa976.pck.gz",
+   "size": 97978055,
+   "sha256": "b21d3d5aa9761596e230d70d8904145e2e88f02fc04aa3b2fa5751ac2d51d24f"
   }
  ],
  "lanzador": {
