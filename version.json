@@ -1,12 +1,11 @@
 {
- "version": "0.47.0",
+ "version": "0.48.0",
  "notas": [
-  "56 edificios grandes rehechos sala a sala, además del zoo",
-  "Romper una pieza ya no tira lo que tiene apoyo más lejos, ni deja nada flotando",
-  "Los bloques macizos vuelan más: 11 casillas los de madera y 5 los de piedra, hierro y acero",
-  "Los techos de las salas grandes ya no se vienen abajo por romper algo cerca",
-  "Salir en plena noche roja ya no la salta: al volver sigue donde estaba",
-  "Arreglado otro bloqueo que podía congelar el juego cerca de edificios"
+  "Más de 400 sitios pequeños repartidos por el mundo para explorar, de 42 tipos distintos",
+  "Casa del árbol, molino, casa bajo la colina, autocaravana, iglú, barco en la arena, platillo estrellado, torres de vigilancia y muchas más",
+  "Notas que cuentan qué pasó. Algunas hablan de un cofre enterrado: queda marcado en el mapa y se saca con una pala",
+  "En el mapa salen con un interrogante hasta que los visitas",
+  "Los zombis suben y entran en ellos"
  ],
  "archivos": [
   {
@@ -17,15 +16,15 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-be8d55c74ef7.pck.gz",
-   "size": 50180026,
-   "sha256": "be8d55c74ef7ede6fd73d6dc8544311a91345714379ffa2fac5bd0baece59e90"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-6fe085628a09.pck.gz",
+   "size": 50232682,
+   "sha256": "6fe085628a099f3ad44ed64ee706519e58a226d4e50c0ac1bae46e6643358660"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-2728603fe317.pck.gz",
-   "size": 59578283,
-   "sha256": "2728603fe3171348622b19b2319ebc296de3b6d863e6a6419c165a02bd51a5bb"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-deb8ad89fcf1.pck.gz",
+   "size": 59720922,
+   "sha256": "deb8ad89fcf130407faef1c5fabfc20fe2aa2253712aab23320fb7fe6565e342"
   }
  ],
  "lanzador": {
