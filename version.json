@@ -1,13 +1,12 @@
 {
- "version": "0.44.1",
+ "version": "0.44.2",
  "notas": [
-  "Pollitos, lechones y terneros con modelo propio, que crecen hasta hacerse adultos",
-  "Cámara libre con la tecla P: mira desde arriba tu base y por dónde vienen los zombis",
-  "Icono del oficio junto al nombre de cada personaje y ayudante",
-  "Herramientas con su nivel, cuál es la siguiente y dónde se hace. La maza de obra ahora es el martillo de acero",
-  "Arreglado: la guía no bajaba con la rueda",
-  "Arreglado: comer montado ya no se queda pendiente hasta bajar",
-  "Los personajes del refugio se abren en lo que te sirve si no tienen misión para ti"
+  "El granjero hace el abono él solo si hay una compostera cerca: lleva las malas hierbas, pone la tierra y lo recoge",
+  "Pollitos, lechones y terneros con modelo propio",
+  "Cámara libre con la tecla P",
+  "Icono del oficio junto al nombre de cada personaje",
+  "Herramientas con su nivel y cuál es la siguiente",
+  "Arreglado: la guía no bajaba con la rueda, y comer montado se quedaba pendiente"
  ],
  "archivos": [
   {
@@ -18,9 +17,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-51f55f4cfef4.pck.gz",
-   "size": 49716535,
-   "sha256": "51f55f4cfef485a317a820512f4f98de592a4db9a1b9b81b4123eecae5bb0977"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-1609e6988180.pck.gz",
+   "size": 49718796,
+   "sha256": "1609e6988180c7ecdf08d798ce2ea0c0a251c2e38ee5ee56fd1dcadcb725d74f"
   },
   {
    "name": "modelos.pck",
