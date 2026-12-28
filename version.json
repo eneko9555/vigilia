@@ -1,12 +1,14 @@
 {
- "version": "0.43.0",
+ "version": "0.44.0",
  "notas": [
-  "60 edificios con silueta e interior propios y 16 sitios nuevos",
-  "Los edificios ya no salen a medias: puertas, cofres y muebles se ven siempre",
-  "24 formas de construir nuevas, secciones ordenadas y cada pieza explicada",
-  "Manguera y aspersor que riega de verdad. Recolector, aspersor, comedero, compostera y hormigonera con niveles",
-  "La pala rellena hoyos con el clic derecho. Mantener el clic izquierdo da el golpe fuerte",
-  "Arreglados el Minero enterrado, los ayudantes en zanjas, las gallinas, la tala en grupo y los huecos entre bloques"
+  "Arreglado: en sitios como el zoo o el hospital había objetos que te bloqueaban y no se veían",
+  "Granjero para contratar: planta, riega, abona, cosecha y da de comer a los animales. Tú eliges qué planta",
+  "Las crías nacen pequeñas y crecen. En el comedero ves cuántas hay y cuánto les falta",
+  "Guía dentro del juego (libro, pestaña Guía) y botón ? en cada estación",
+  "Fabricar: buscador, botón Puedo hacer, dónde se hace cada cosa y qué te falta",
+  "Comedero con todo a la vista: animales, qué dan, cuándo crían y cuánta comida queda",
+  "Más vida: pájaros que levantan el vuelo, buitres y zombis en grupo o comiendo",
+  "Arreglado: iconos que faltaban al mejorar equipo en la forja"
  ],
  "archivos": [
   {
@@ -17,15 +19,15 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-1f18c230e0e1.pck.gz",
-   "size": 49644667,
-   "sha256": "1f18c230e0e1358b34912210c65eebb05187d5feedcda4a297297cec73f356d6"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-cf63c7a620d5.pck.gz",
+   "size": 49709123,
+   "sha256": "cf63c7a620d5482fce2b305d7b785d05b3e385025208d1cdb23c37354d4710e6"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-d700994e67e8.pck.gz",
-   "size": 64694061,
-   "sha256": "d700994e67e8ce1c8f866829cd15f50b0420d5b75164c58fe905f3c6edd429bd"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-ecce182fa51b.pck.gz",
+   "size": 64722051,
+   "sha256": "ecce182fa51b8ca67a2279f3bdc23f114d0592b40ee48121a5c15cf73e4de78f"
   }
  ],
  "lanzador": {
