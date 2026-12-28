@@ -1,7 +1,7 @@
 {
- "version": "0.44.2",
+ "version": "0.44.3",
  "notas": [
-  "El granjero hace el abono él solo si hay una compostera cerca: lleva las malas hierbas, pone la tierra y lo recoge",
+  "El granjero hace el abono: ponle una compostera cerca y tierra en su caja, 3 por tanda. Las malas hierbas las junta él, y te avisa si le falta tierra",
   "Pollitos, lechones y terneros con modelo propio",
   "Cámara libre con la tecla P",
   "Icono del oficio junto al nombre de cada personaje",
@@ -17,9 +17,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-1609e6988180.pck.gz",
-   "size": 49718796,
-   "sha256": "1609e6988180c7ecdf08d798ce2ea0c0a251c2e38ee5ee56fd1dcadcb725d74f"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-85543a816fc5.pck.gz",
+   "size": 49718972,
+   "sha256": "85543a816fc53ac8156b9c8bf41f44c103b79d9713d8f435a3bf87bedd8d6aa3"
   },
   {
    "name": "modelos.pck",
