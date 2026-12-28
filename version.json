@@ -1,12 +1,14 @@
 {
- "version": "0.44.3",
+ "version": "0.45.0",
  "notas": [
-  "El granjero hace el abono: ponle una compostera cerca y tierra en su caja, 3 por tanda. Las malas hierbas las junta él, y te avisa si le falta tierra",
-  "Pollitos, lechones y terneros con modelo propio",
-  "Cámara libre con la tecla P",
-  "Icono del oficio junto al nombre de cada personaje",
-  "Herramientas con su nivel y cuál es la siguiente",
-  "Arreglado: la guía no bajaba con la rueda, y comer montado se quedaba pendiente"
+  "Fabricar en cantidad: 1, 5, 10, 50, 100, 500 o el máximo, a mano y en todas las estaciones. Los pedidos grandes salen por hornadas",
+  "Con dos estaciones iguales juntas, siempre usas la que abres",
+  "Alarmas nuevas: ves el sensor, puedes pasar agachado, cortar los cables o romperlo. Si suena, se apaga cortando el cable",
+  "Las oleadas del cofre final ya llegan hasta ti: no se pierden ni se quedan picando paredes",
+  "Los zombis abren de un empujón las puertas de los edificios. Las tuyas las tienen que tirar",
+  "Los ayudantes saltan bloques y escalan muros de hasta tres",
+  "Arco y ballesta: se ve dónde apuntas y la flecha sale del arma",
+  "Arreglado: el juego podía quedarse congelado al reaparecer lejos"
  ],
  "archivos": [
   {
@@ -17,9 +19,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-85543a816fc5.pck.gz",
-   "size": 49718972,
-   "sha256": "85543a816fc53ac8156b9c8bf41f44c103b79d9713d8f435a3bf87bedd8d6aa3"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-feed7da40519.pck.gz",
+   "size": 49743585,
+   "sha256": "feed7da40519f33a532567fc4fec82fe3e99a320dd4a8806aa4a1733defbad83"
   },
   {
    "name": "modelos.pck",
