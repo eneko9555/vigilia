@@ -1,7 +1,12 @@
 {
- "version": "0.42.2",
+ "version": "0.43.0",
  "notas": [
-  "Ajustes: opción de sombras. Todas, sin las de las nubes o sin sombras (la que más FPS da)"
+  "60 edificios con silueta e interior propios y 16 sitios nuevos",
+  "Los edificios ya no salen a medias: puertas, cofres y muebles se ven siempre",
+  "24 formas de construir nuevas, secciones ordenadas y cada pieza explicada",
+  "Manguera y aspersor que riega de verdad. Recolector, aspersor, comedero, compostera y hormigonera con niveles",
+  "La pala rellena hoyos con el clic derecho. Mantener el clic izquierdo da el golpe fuerte",
+  "Arreglados el Minero enterrado, los ayudantes en zanjas, las gallinas, la tala en grupo y los huecos entre bloques"
  ],
  "archivos": [
   {
@@ -12,9 +17,15 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-ea0df7f78443.pck.gz",
-   "size": 89516717,
-   "sha256": "ea0df7f784439860900d31060afe7db6f38d7e4471b4590c68f8f31ee10a1e7f"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-1f18c230e0e1.pck.gz",
+   "size": 49644667,
+   "sha256": "1f18c230e0e1358b34912210c65eebb05187d5feedcda4a297297cec73f356d6"
+  },
+  {
+   "name": "modelos.pck",
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-d700994e67e8.pck.gz",
+   "size": 64694061,
+   "sha256": "d700994e67e8ce1c8f866829cd15f50b0420d5b75164c58fe905f3c6edd429bd"
   }
  ],
  "lanzador": {
