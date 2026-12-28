@@ -1,14 +1,9 @@
 {
- "version": "0.45.0",
+ "version": "0.46.0",
  "notas": [
-  "Fabricar en cantidad: 1, 5, 10, 50, 100, 500 o el máximo, a mano y en todas las estaciones. Los pedidos grandes salen por hornadas",
-  "Con dos estaciones iguales juntas, siempre usas la que abres",
-  "Alarmas nuevas: ves el sensor, puedes pasar agachado, cortar los cables o romperlo. Si suena, se apaga cortando el cable",
-  "Las oleadas del cofre final ya llegan hasta ti: no se pierden ni se quedan picando paredes",
-  "Los zombis abren de un empujón las puertas de los edificios. Las tuyas las tienen que tirar",
-  "Los ayudantes saltan bloques y escalan muros de hasta tres",
-  "Arco y ballesta: se ve dónde apuntas y la flecha sale del arma",
-  "Arreglado: el juego podía quedarse congelado al reaparecer lejos"
+  "Zoo rehecho entero a mano: vestíbulo con taquillas, pajarera bajo la cúpula, monos, felinos, nutrias, terrario, cafetería, tienda, cocina de los animales, cuarentena, clínica veterinaria y dirección. Más de 500 muebles y decorados, muchos solo de aquí",
+  "Arreglado un bloqueo que podía dejar el juego congelado al cargar una zona lejana",
+  "Si tienes tu base dentro del zoo, el edificio se queda como estaba"
  ],
  "archivos": [
   {
@@ -19,15 +14,15 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-feed7da40519.pck.gz",
-   "size": 49743585,
-   "sha256": "feed7da40519f33a532567fc4fec82fe3e99a320dd4a8806aa4a1733defbad83"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-69dd0a861629.pck.gz",
+   "size": 50107794,
+   "sha256": "69dd0a8616299d50809e14213b6f0637119e50aeb591ec8c389fac3148993c14"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-7999ef785eb4.pck.gz",
-   "size": 64972334,
-   "sha256": "7999ef785eb4d7bac56eb8ea7b475ba5ba2122b4022b4740e10a5137e61ef3a8"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-106983e109b7.pck.gz",
+   "size": 65138321,
+   "sha256": "106983e109b7655d05ebbe8f8a44e275d3a688572a87780ad9779e904f423136"
   }
  ],
  "lanzador": {
