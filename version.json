@@ -1,8 +1,7 @@
 {
- "version": "0.42.1",
+ "version": "0.42.2",
  "notas": [
-  "Calidad Ultra afinada: menos niebla de día y al amanecer, los colores se ven más limpios",
-  "Refugio: dos vecinos ya no charlan metidos en el banco"
+  "Ajustes: opción de sombras. Todas, sin las de las nubes o sin sombras (la que más FPS da)"
  ],
  "archivos": [
   {
@@ -13,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-4f01f9a928c6.pck.gz",
-   "size": 89528196,
-   "sha256": "4f01f9a928c62973b8800b54955a9ce073beaaad72d6dbc26a1fc1ff9a82b7f6"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-ea0df7f78443.pck.gz",
+   "size": 89516717,
+   "sha256": "ea0df7f784439860900d31060afe7db6f38d7e4471b4590c68f8f31ee10a1e7f"
   }
  ],
  "lanzador": {
