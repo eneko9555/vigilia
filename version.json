@@ -1,9 +1,12 @@
 {
- "version": "0.46.0",
+ "version": "0.47.0",
  "notas": [
-  "Zoo rehecho entero a mano: vestíbulo con taquillas, pajarera bajo la cúpula, monos, felinos, nutrias, terrario, cafetería, tienda, cocina de los animales, cuarentena, clínica veterinaria y dirección. Más de 500 muebles y decorados, muchos solo de aquí",
-  "Arreglado un bloqueo que podía dejar el juego congelado al cargar una zona lejana",
-  "Si tienes tu base dentro del zoo, el edificio se queda como estaba"
+  "56 edificios grandes rehechos sala a sala, además del zoo",
+  "Romper una pieza ya no tira lo que tiene apoyo más lejos, ni deja nada flotando",
+  "Los bloques macizos vuelan más: 11 casillas los de madera y 5 los de piedra, hierro y acero",
+  "Los techos de las salas grandes ya no se vienen abajo por romper algo cerca",
+  "Salir en plena noche roja ya no la salta: al volver sigue donde estaba",
+  "Arreglado otro bloqueo que podía congelar el juego cerca de edificios"
  ],
  "archivos": [
   {
@@ -14,15 +17,15 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-69dd0a861629.pck.gz",
-   "size": 50107794,
-   "sha256": "69dd0a8616299d50809e14213b6f0637119e50aeb591ec8c389fac3148993c14"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-be8d55c74ef7.pck.gz",
+   "size": 50180026,
+   "sha256": "be8d55c74ef7ede6fd73d6dc8544311a91345714379ffa2fac5bd0baece59e90"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-106983e109b7.pck.gz",
-   "size": 65138321,
-   "sha256": "106983e109b7655d05ebbe8f8a44e275d3a688572a87780ad9779e904f423136"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-2728603fe317.pck.gz",
+   "size": 59578283,
+   "sha256": "2728603fe3171348622b19b2319ebc296de3b6d863e6a6419c165a02bd51a5bb"
   }
  ],
  "lanzador": {
