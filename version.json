@@ -1,14 +1,13 @@
 {
- "version": "0.44.0",
+ "version": "0.44.1",
  "notas": [
-  "Arreglado: en sitios como el zoo o el hospital había objetos que te bloqueaban y no se veían",
-  "Granjero para contratar: planta, riega, abona, cosecha y da de comer a los animales. Tú eliges qué planta",
-  "Las crías nacen pequeñas y crecen. En el comedero ves cuántas hay y cuánto les falta",
-  "Guía dentro del juego (libro, pestaña Guía) y botón ? en cada estación",
-  "Fabricar: buscador, botón Puedo hacer, dónde se hace cada cosa y qué te falta",
-  "Comedero con todo a la vista: animales, qué dan, cuándo crían y cuánta comida queda",
-  "Más vida: pájaros que levantan el vuelo, buitres y zombis en grupo o comiendo",
-  "Arreglado: iconos que faltaban al mejorar equipo en la forja"
+  "Pollitos, lechones y terneros con modelo propio, que crecen hasta hacerse adultos",
+  "Cámara libre con la tecla P: mira desde arriba tu base y por dónde vienen los zombis",
+  "Icono del oficio junto al nombre de cada personaje y ayudante",
+  "Herramientas con su nivel, cuál es la siguiente y dónde se hace. La maza de obra ahora es el martillo de acero",
+  "Arreglado: la guía no bajaba con la rueda",
+  "Arreglado: comer montado ya no se queda pendiente hasta bajar",
+  "Los personajes del refugio se abren en lo que te sirve si no tienen misión para ti"
  ],
  "archivos": [
   {
@@ -19,15 +18,15 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-cf63c7a620d5.pck.gz",
-   "size": 49709123,
-   "sha256": "cf63c7a620d5482fce2b305d7b785d05b3e385025208d1cdb23c37354d4710e6"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-51f55f4cfef4.pck.gz",
+   "size": 49716535,
+   "sha256": "51f55f4cfef485a317a820512f4f98de592a4db9a1b9b81b4123eecae5bb0977"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-ecce182fa51b.pck.gz",
-   "size": 64722051,
-   "sha256": "ecce182fa51b8ca67a2279f3bdc23f114d0592b40ee48121a5c15cf73e4de78f"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-7999ef785eb4.pck.gz",
+   "size": 64972334,
+   "sha256": "7999ef785eb4d7bac56eb8ea7b475ba5ba2122b4022b4740e10a5137e61ef3a8"
   }
  ],
  "lanzador": {
