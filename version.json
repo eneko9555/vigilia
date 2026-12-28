@@ -1,11 +1,7 @@
 {
- "version": "0.48.0",
+ "version": "0.48.1",
  "notas": [
-  "Más de 400 sitios pequeños repartidos por el mundo para explorar, de 42 tipos distintos",
-  "Casa del árbol, molino, casa bajo la colina, autocaravana, iglú, barco en la arena, platillo estrellado, torres de vigilancia y muchas más",
-  "Notas que cuentan qué pasó. Algunas hablan de un cofre enterrado: queda marcado en el mapa y se saca con una pala",
-  "En el mapa salen con un interrogante hasta que los visitas",
-  "Los zombis suben y entran en ellos"
+  "Los sitios pequeños ya no salen con interrogante en el mapa: aparecen cuando habéis estado"
  ],
  "archivos": [
   {
@@ -16,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-6fe085628a09.pck.gz",
-   "size": 50232682,
-   "sha256": "6fe085628a099f3ad44ed64ee706519e58a226d4e50c0ac1bae46e6643358660"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-7146218f7f57.pck.gz",
+   "size": 50232355,
+   "sha256": "7146218f7f57fbfe1de6b8ff107982b309de67c55d0dfc45290b0bff9b9dee31"
   },
   {
    "name": "modelos.pck",
