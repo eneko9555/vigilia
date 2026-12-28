@@ -1,10 +1,8 @@
 {
- "version": "0.42.0",
+ "version": "0.42.1",
  "notas": [
-  "Más FPS sin perder calidad: árboles, hierba y suelo gastan casi la mitad de gráfica y se ven igual",
-  "Refugios con vida: vecinos que cocinan, barren, cargan, cuidan el huerto y las gallinas, venden, charlan y se sientan al fuego por la noche con guitarra",
-  "Refugios decorados: puestos, toldos, banderines, mesas, tendales y cocina",
-  "Calidad Ultra nueva para gráficas potentes: niebla con rayos de sol, luz rebotada, reflejos en el agua y más distancia"
+  "Calidad Ultra afinada: menos niebla de día y al amanecer, los colores se ven más limpios",
+  "Refugio: dos vecinos ya no charlan metidos en el banco"
  ],
  "archivos": [
   {
@@ -15,9 +13,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-4358fb01aaa9.pck.gz",
-   "size": 89527923,
-   "sha256": "4358fb01aaa97a32ed9b37a7c59b7d77013603a714da3b5a36807c6dc9b8f9d5"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-4f01f9a928c6.pck.gz",
+   "size": 89528196,
+   "sha256": "4f01f9a928c62973b8800b54955a9ce073beaaad72d6dbc26a1fc1ff9a82b7f6"
   }
  ],
  "lanzador": {
