@@ -1,7 +1,7 @@
 {
- "version": "0.52.0",
+ "version": "0.52.1",
  "notas": [
-  "Ocho sitios nuevos para explorar alrededor del campamento. Las guías, al día con todo lo nuevo."
+  "Los zombis ya suben a por ti a la tercera planta y más arriba, aunque haya una puerta cerrada."
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-e3cb475f23e5.pck.gz",
-   "size": 51031667,
-   "sha256": "e3cb475f23e56d695f5da0661c47bf5483308d896d99472fffea6b101ae40869"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-e218dd1b7d06.pck.gz",
+   "size": 51031673,
+   "sha256": "e218dd1b7d06c64e3c17b5e7ba53c4d8c2c01f80231a37cabd3786d59c71e0cd"
   },
   {
    "name": "modelos.pck",
