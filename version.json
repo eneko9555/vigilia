@@ -1,7 +1,7 @@
 {
- "version": "0.49.0",
+ "version": "0.50.0",
  "notas": [
-  "Electricidad en la base: generador, placas, molino, baterías y cables. Cuchillas, torretas y placas eléctricas necesitan corriente. Casas de los pueblos y del campamento rehechas."
+  "Bebidas con ventaja: café, té helado, zumo, energética, cerveza y aguardiente, y barril de fermentar. Heridas: sangrar, tobillo torcido e infección, cada una con su cura."
  ],
  "archivos": [
   {
@@ -12,15 +12,15 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-5ef93147fc10.pck.gz",
-   "size": 50697602,
-   "sha256": "5ef93147fc1007b0903d5ad8916be67190cd2d4f52d1a1f01b23fb7a28823e6e"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-d7c0761dc2f5.pck.gz",
+   "size": 50984917,
+   "sha256": "d7c0761dc2f5f0f5e6fc91d8f39ecae5196805be059b95b1b6559c4d633967d8"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-13fc154b508b.pck.gz",
-   "size": 59941842,
-   "sha256": "13fc154b508b787bf371f45d355620b93f835c48b282456bb1a659323bd424bf"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-63e307222a54.pck.gz",
+   "size": 60256018,
+   "sha256": "63e307222a5404e92ac98cd2938b1cb08504ea55b2c46eb4c913a1130205b9f8"
   }
  ],
  "lanzador": {
