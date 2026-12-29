@@ -1,7 +1,7 @@
 {
- "version": "0.58.0",
+ "version": "0.59.0",
  "notas": [
-  "Luz y texturas nuevas en todo el juego. Dentro de los edificios la luz sale de lámparas y ventanas, y paredes, madera, muebles y telas tienen textura con relieve. Fuera, luz más cálida, bruma entre los árboles, tierra con barro y charcos, asfalto gastado, y chapa y cristal que reflejan el cielo. Personas y zombis un 10 % más pequeños: los techos ya no parecen tan bajos. En tercera persona tu personaje ya no tapa la vista con una pared detrás. Las texturas se quitan en Ajustes, en Texturas pintadas y relieve."
+  "La luz de dentro, revisada entera. El sol entra por las ventanas y dibuja su forma en el suelo, las lámparas del techo alumbran de verdad por la noche, y ya no se cuelan puntitos de luz por las juntas. Las baldosas ya no enseñan ladrillo. Prueba del mar en el menú: agua, islas, una balsa y un velero para llevarlo entre varios, con cañones y cubierta donde construir. Los equipos Polar y Nómada ya no salen: para el frío y el calor valen los de estilo de cada zona. La guía tiene el tema El mar."
  ],
  "archivos": [
   {
@@ -12,15 +12,15 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-9fd4d4042d39.pck.gz",
-   "size": 52249890,
-   "sha256": "9fd4d4042d39d760ddbe032fef6ee89cb6ed8a95675e6191a96010a2bce5e2fe"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-fbed3292ce73.pck.gz",
+   "size": 52259517,
+   "sha256": "fbed3292ce734a9f078e377592336095d17c9a5dc2604378d25806a9379b23d7"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-13ed28aca81e.pck.gz",
-   "size": 79541485,
-   "sha256": "13ed28aca81e2431131ae1b70de8461b8bc836bc8fc47610838ca410c6289a78"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-c5c1c42bd5ac.pck.gz",
+   "size": 79540933,
+   "sha256": "c5c1c42bd5ac23c148ac3e5108e85aa687feb8c41dd8594c2af7257eec586a3e"
   }
  ],
  "lanzador": {
