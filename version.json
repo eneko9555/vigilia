@@ -1,7 +1,7 @@
 {
- "version": "0.54.0",
+ "version": "0.55.0",
  "notas": [
-  "Malherido al morir, menos infecciones y primera noche roja más suave"
+  "Animaciones nuevas al lanzar, usar objetos y en las habilidades de la X, golpes con más peso. Explosiones sin tirones, con onda y humo de verdad. El juego ya no baja la resolución solo. Puertas repasadas en todos los edificios: abren sin chocar, las anchas son una sola puerta de dos hojas y las contraventanas no estorban. Mudar a tus ayudantes a otra base desde el puesto. Al entrar en una partida ya se ve lo que otros construyen mientras cargas."
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-65d564c7ca7a.pck.gz",
-   "size": 51048938,
-   "sha256": "65d564c7ca7a991f390761a1c0c602931a2ef2bbfae5f7b7fe58874422f6c3a3"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-96bc564a4d3e.pck.gz",
+   "size": 51080437,
+   "sha256": "96bc564a4d3ec54c59951ea665cea1a906f64912014022049c717c736d5a9b78"
   },
   {
    "name": "modelos.pck",
