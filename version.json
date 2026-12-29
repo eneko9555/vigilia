@@ -1,7 +1,7 @@
 {
- "version": "0.48.1",
+ "version": "0.49.0",
  "notas": [
-  "Los sitios pequeños ya no salen con interrogante en el mapa: aparecen cuando habéis estado"
+  "Electricidad en la base: generador, placas, molino, baterías y cables. Cuchillas, torretas y placas eléctricas necesitan corriente. Casas de los pueblos y del campamento rehechas."
  ],
  "archivos": [
   {
@@ -12,15 +12,15 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-7146218f7f57.pck.gz",
-   "size": 50232355,
-   "sha256": "7146218f7f57fbfe1de6b8ff107982b309de67c55d0dfc45290b0bff9b9dee31"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-5ef93147fc10.pck.gz",
+   "size": 50697602,
+   "sha256": "5ef93147fc1007b0903d5ad8916be67190cd2d4f52d1a1f01b23fb7a28823e6e"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-deb8ad89fcf1.pck.gz",
-   "size": 59720922,
-   "sha256": "deb8ad89fcf130407faef1c5fabfc20fe2aa2253712aab23320fb7fe6565e342"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-13fc154b508b.pck.gz",
+   "size": 59941842,
+   "sha256": "13fc154b508b787bf371f45d355620b93f835c48b282456bb1a659323bd424bf"
   }
  ],
  "lanzador": {
