@@ -1,7 +1,7 @@
 {
- "version": "0.51.0",
+ "version": "0.52.0",
  "notas": [
-  "Tirolinas: dos postes, una cuerda y a colgarse, hasta 60 bloques. También en coop."
+  "Ocho sitios nuevos para explorar alrededor del campamento. Las guías, al día con todo lo nuevo."
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-3347cbfadabd.pck.gz",
-   "size": 51030254,
-   "sha256": "3347cbfadabd3e3f5a0c253eea28c5e4aea1358149ffef4f7b643f5e088d713b"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-e3cb475f23e5.pck.gz",
+   "size": 51031667,
+   "sha256": "e3cb475f23e56d695f5da0661c47bf5483308d896d99472fffea6b101ae40869"
   },
   {
    "name": "modelos.pck",
