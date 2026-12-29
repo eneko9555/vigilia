@@ -1,7 +1,7 @@
 {
- "version": "0.61.0",
+ "version": "0.62.0",
  "notas": [
-  "La luz de dentro ya no cambia al andar. Al caer un árbol levanta polvo y choca con lo que pilla. Las puertas de dos hojas se rompen enteras. Prueba del mar: tres barcos (balsa, velero y galeón), se sube trepando por la escala, se trepa al palo, cañones con mecha, tres municiones y recarga a tiempo, velas que se mueven, barcos que se hunden, y nadar siguiendo las olas"
+  "El océano: puerto La Deriva, astillero, islas de los Despiertos, combate naval y la historia hasta el Almirante. Arreglados los faroles que no se encendían"
  ],
  "archivos": [
   {
@@ -12,15 +12,15 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-a0edbbe4c5bc.pck.gz",
-   "size": 54832613,
-   "sha256": "a0edbbe4c5bc4d2a9075cadd39c3d6d078b41cc7c89a7c10992bbd308ee2e93a"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-126299af1a4e.pck.gz",
+   "size": 55142038,
+   "sha256": "126299af1a4e26879cc9cf04c04923dd83917ff50a87c80ee53b1685af356f91"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-20c5cc657baa.pck.gz",
-   "size": 81203301,
-   "sha256": "20c5cc657baaf8efaa07270652399bbd55eb8f313735a60319836437a90f8711"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-61e96d9a0e3b.pck.gz",
+   "size": 85178648,
+   "sha256": "61e96d9a0e3b288dfa854514cab9b522b3a02e243205e74fee6905581027911e"
   }
  ],
  "lanzador": {
