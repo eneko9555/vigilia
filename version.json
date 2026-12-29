@@ -1,7 +1,7 @@
 {
- "version": "0.53.0",
+ "version": "0.54.0",
  "notas": [
-  "La nevera ahora se abre: guarda dentro comida y bebida. Con corriente, a los 5 minutos quedan frescas y su ventaja dura un 50% más."
+  "Malherido al morir, menos infecciones y primera noche roja más suave"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-548f3f762337.pck.gz",
-   "size": 51036738,
-   "sha256": "548f3f762337339ef42ef80210a1275e4a72eda01c0fdb6b03cf5b128d4fa30b"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-65d564c7ca7a.pck.gz",
+   "size": 51048938,
+   "sha256": "65d564c7ca7a991f390761a1c0c602931a2ef2bbfae5f7b7fe58874422f6c3a3"
   },
   {
    "name": "modelos.pck",
