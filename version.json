@@ -1,7 +1,7 @@
 {
- "version": "0.57.0",
+ "version": "0.57.1",
  "notas": [
-  "Mucho más rápido con muchos zombis. Golpes nuevos con más recorrido, la mira siempre a la vista y el suelo que se rompe de verdad"
+  "Sin tirón cuando revienta un zombi, el golpe fuerte carga desde que aprietas y el Saqueador ya no dispara: embiste"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-c38b2290d6d4.pck.gz",
-   "size": 52237232,
-   "sha256": "c38b2290d6d449a4af715a68c29cc12d60bc2bf350d44076f98e9ba30fe90aaa"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-7ebb7acb6c55.pck.gz",
+   "size": 52239705,
+   "sha256": "7ebb7acb6c554970c69761bf793ee3b22aeb05f09b97621b7d2ec5814ee1d89a"
   },
   {
    "name": "modelos.pck",
