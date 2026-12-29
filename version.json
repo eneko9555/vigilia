@@ -1,7 +1,7 @@
 {
- "version": "0.50.0",
+ "version": "0.51.0",
  "notas": [
-  "Bebidas con ventaja: café, té helado, zumo, energética, cerveza y aguardiente, y barril de fermentar. Heridas: sangrar, tobillo torcido e infección, cada una con su cura."
+  "Tirolinas: dos postes, una cuerda y a colgarse, hasta 60 bloques. También en coop."
  ],
  "archivos": [
   {
@@ -12,15 +12,15 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-d7c0761dc2f5.pck.gz",
-   "size": 50984917,
-   "sha256": "d7c0761dc2f5f0f5e6fc91d8f39ecae5196805be059b95b1b6559c4d633967d8"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-3347cbfadabd.pck.gz",
+   "size": 51030254,
+   "sha256": "3347cbfadabd3e3f5a0c253eea28c5e4aea1358149ffef4f7b643f5e088d713b"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-63e307222a54.pck.gz",
-   "size": 60256018,
-   "sha256": "63e307222a5404e92ac98cd2938b1cb08504ea55b2c46eb4c913a1130205b9f8"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-6f782ce90283.pck.gz",
+   "size": 60300482,
+   "sha256": "6f782ce902833f19749b42e5503645e7c1fac3ad6ba1a490aab7dc6d29c9e7e4"
   }
  ],
  "lanzador": {
