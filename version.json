@@ -1,7 +1,7 @@
 {
- "version": "0.59.0",
+ "version": "0.60.0",
  "notas": [
-  "La luz de dentro, revisada entera. El sol entra por las ventanas y dibuja su forma en el suelo, las lámparas del techo alumbran de verdad por la noche, y ya no se cuelan puntitos de luz por las juntas. Las baldosas ya no enseñan ladrillo. Prueba del mar en el menú: agua, islas, una balsa y un velero para llevarlo entre varios, con cañones y cubierta donde construir. Los equipos Polar y Nómada ya no salen: para el frío y el calor valen los de estilo de cada zona. La guía tiene el tema El mar."
+  "Mar nuevo: barcos que rompen el agua, estela, espuma y olas rehechas. Sol sin palidez, charcos solo con lluvia, frio y calor segun el equipo, forro termico y guia revisada"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-fbed3292ce73.pck.gz",
-   "size": 52259517,
-   "sha256": "fbed3292ce734a9f078e377592336095d17c9a5dc2604378d25806a9379b23d7"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-5c65475bfd57.pck.gz",
+   "size": 54801065,
+   "sha256": "5c65475bfd57a2822d23c110f69f5c687265a4ad8d120bcbe0e9b363fcc426b7"
   },
   {
    "name": "modelos.pck",
