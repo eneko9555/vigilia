@@ -1,7 +1,7 @@
 {
- "version": "0.56.0",
+ "version": "0.56.1",
  "notas": [
-  "Sin parpadeos en edificios. Golpe cargado y técnica de la X propios de cada arma, y crecen con el arma"
+  "Todo lleva su nivel de I a V con la misma escala: armas, herramientas, ropa, mochilas y materiales de construir"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-aae2fd79deac.pck.gz",
-   "size": 52225457,
-   "sha256": "aae2fd79deacfe1f33f62c3bcf3cdeb9add99446ffe7d33b6999f4206cf77c53"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-4dec2a5ef1d8.pck.gz",
+   "size": 52229678,
+   "sha256": "4dec2a5ef1d847dc8e12841940b111c98b9ea9ae3a17aee47654e14ba3b5be19"
   },
   {
    "name": "modelos.pck",
