@@ -1,7 +1,7 @@
 {
- "version": "0.60.0",
+ "version": "0.61.0",
  "notas": [
-  "Mar nuevo: barcos que rompen el agua, estela, espuma y olas rehechas. Sol sin palidez, charcos solo con lluvia, frio y calor segun el equipo, forro termico y guia revisada"
+  "La luz de dentro ya no cambia al andar. Al caer un árbol levanta polvo y choca con lo que pilla. Las puertas de dos hojas se rompen enteras. Prueba del mar: tres barcos (balsa, velero y galeón), se sube trepando por la escala, se trepa al palo, cañones con mecha, tres municiones y recarga a tiempo, velas que se mueven, barcos que se hunden, y nadar siguiendo las olas"
  ],
  "archivos": [
   {
@@ -12,15 +12,15 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-5c65475bfd57.pck.gz",
-   "size": 54801065,
-   "sha256": "5c65475bfd57a2822d23c110f69f5c687265a4ad8d120bcbe0e9b363fcc426b7"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-a0edbbe4c5bc.pck.gz",
+   "size": 54832613,
+   "sha256": "a0edbbe4c5bc4d2a9075cadd39c3d6d078b41cc7c89a7c10992bbd308ee2e93a"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-c5c1c42bd5ac.pck.gz",
-   "size": 79540933,
-   "sha256": "c5c1c42bd5ac23c148ac3e5108e85aa687feb8c41dd8594c2af7257eec586a3e"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-20c5cc657baa.pck.gz",
+   "size": 81203301,
+   "sha256": "20c5cc657baaf8efaa07270652399bbd55eb8f313735a60319836437a90f8711"
   }
  ],
  "lanzador": {
