@@ -1,7 +1,7 @@
 {
- "version": "0.52.1",
+ "version": "0.53.0",
  "notas": [
-  "Los zombis ya suben a por ti a la tercera planta y más arriba, aunque haya una puerta cerrada."
+  "La nevera ahora se abre: guarda dentro comida y bebida. Con corriente, a los 5 minutos quedan frescas y su ventaja dura un 50% más."
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-e218dd1b7d06.pck.gz",
-   "size": 51031673,
-   "sha256": "e218dd1b7d06c64e3c17b5e7ba53c4d8c2c01f80231a37cabd3786d59c71e0cd"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-548f3f762337.pck.gz",
+   "size": 51036738,
+   "sha256": "548f3f762337339ef42ef80210a1275e4a72eda01c0fdb6b03cf5b128d4fa30b"
   },
   {
    "name": "modelos.pck",
