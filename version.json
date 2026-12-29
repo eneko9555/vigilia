@@ -1,7 +1,7 @@
 {
- "version": "0.55.0",
+ "version": "0.56.0",
  "notas": [
-  "Animaciones nuevas al lanzar, usar objetos y en las habilidades de la X, golpes con más peso. Explosiones sin tirones, con onda y humo de verdad. El juego ya no baja la resolución solo. Puertas repasadas en todos los edificios: abren sin chocar, las anchas son una sola puerta de dos hojas y las contraventanas no estorban. Mudar a tus ayudantes a otra base desde el puesto. Al entrar en una partida ya se ve lo que otros construyen mientras cargas."
+  "Sin parpadeos en edificios. Golpe cargado y técnica de la X propios de cada arma, y crecen con el arma"
  ],
  "archivos": [
   {
@@ -12,15 +12,15 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-96bc564a4d3e.pck.gz",
-   "size": 51080437,
-   "sha256": "96bc564a4d3ec54c59951ea665cea1a906f64912014022049c717c736d5a9b78"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-aae2fd79deac.pck.gz",
+   "size": 52225457,
+   "sha256": "aae2fd79deacfe1f33f62c3bcf3cdeb9add99446ffe7d33b6999f4206cf77c53"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-6f782ce90283.pck.gz",
-   "size": 60300482,
-   "sha256": "6f782ce902833f19749b42e5503645e7c1fac3ad6ba1a490aab7dc6d29c9e7e4"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-ba46097d3988.pck.gz",
+   "size": 69769980,
+   "sha256": "ba46097d39881ffcb92ff9f1200d722e8217869025cc0abf88d8ce7969e5b012"
   }
  ],
  "lanzador": {
