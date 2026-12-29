@@ -1,7 +1,7 @@
 {
- "version": "0.57.1",
+ "version": "0.58.0",
  "notas": [
-  "Sin tirón cuando revienta un zombi, el golpe fuerte carga desde que aprietas y el Saqueador ya no dispara: embiste"
+  "Luz y texturas nuevas en todo el juego. Dentro de los edificios la luz sale de lámparas y ventanas, y paredes, madera, muebles y telas tienen textura con relieve. Fuera, luz más cálida, bruma entre los árboles, tierra con barro y charcos, asfalto gastado, y chapa y cristal que reflejan el cielo. Personas y zombis un 10 % más pequeños: los techos ya no parecen tan bajos. En tercera persona tu personaje ya no tapa la vista con una pared detrás. Las texturas se quitan en Ajustes, en Texturas pintadas y relieve."
  ],
  "archivos": [
   {
@@ -12,15 +12,15 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-7ebb7acb6c55.pck.gz",
-   "size": 52239705,
-   "sha256": "7ebb7acb6c554970c69761bf793ee3b22aeb05f09b97621b7d2ec5814ee1d89a"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-9fd4d4042d39.pck.gz",
+   "size": 52249890,
+   "sha256": "9fd4d4042d39d760ddbe032fef6ee89cb6ed8a95675e6191a96010a2bce5e2fe"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-ba46097d3988.pck.gz",
-   "size": 69769980,
-   "sha256": "ba46097d39881ffcb92ff9f1200d722e8217869025cc0abf88d8ce7969e5b012"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-13ed28aca81e.pck.gz",
+   "size": 79541485,
+   "sha256": "13ed28aca81e2431131ae1b70de8461b8bc836bc8fc47610838ca410c6289a78"
   }
  ],
  "lanzador": {
