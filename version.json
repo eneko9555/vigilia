@@ -1,7 +1,7 @@
 {
- "version": "0.67.0",
+ "version": "0.67.1",
  "notas": [
-  "Barcos: conducción nueva, choque con el puerto, cañones que giran bien, vida y tripulación de los enemigos, cofres en bases y barcos, vías de agua. Bases que crecen. Olas que rompen, luz bajo el agua y texturas nuevas en todo"
+  "Las olas suben y bajan por la arena, velas a mano otra vez (rueda o Z y X), sin corte de luz en la cresta de la ola y un 30 % menos de botín y recursos"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-6a5a504aef94.pck.gz",
-   "size": 55897066,
-   "sha256": "6a5a504aef94a93771b94f4afc3656ba69aacafcf899e3d1b1f5d589ba88e801"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-f502aa371113.pck.gz",
+   "size": 55898504,
+   "sha256": "f502aa371113caff50ed20ee49edbe5c5c20aef6903257eca6daaa43f7f62092"
   },
   {
    "name": "modelos.pck",
