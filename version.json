@@ -1,7 +1,7 @@
 {
- "version": "0.68.5",
+ "version": "0.68.6",
  "notas": [
-  "El juego pinta siempre a la resolución de tu monitor, nunca por encima"
+  "Menos tirones al moverte por el mapa: cada casa se prepara una sola vez y el repaso de casas cuesta menos de la mitad"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-fb93272815a5.pck.gz",
-   "size": 62369933,
-   "sha256": "fb93272815a55daa4afc312454d74ca152fee6b4711849c57051897638582e17"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-c5b45cde55dd.pck.gz",
+   "size": 62371385,
+   "sha256": "c5b45cde55ddffe82023f4e50e2ae8954ae29ad9f54b3a4c03aaf8bd1535758f"
   },
   {
    "name": "modelos.pck",
