@@ -1,7 +1,7 @@
 {
- "version": "0.64.0",
+ "version": "0.65.0",
  "notas": [
-  "El Leviatán, ballenas, crucero, plataforma, submarino y Gran Faro, conjuntos de Corsario y Almirante, botellas de buceo"
+  "Barco hospital y palafitos, tres misiones nuevas en la historia del mar, arponera de asalto y capitanes con su truco"
  ],
  "archivos": [
   {
@@ -12,15 +12,15 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-963e679a68cf.pck.gz",
-   "size": 55834197,
-   "sha256": "963e679a68cfe4cc66c84afc0750bb47594b763c11cec4310b8b3bd8f5fbfe6f"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-128fcee17d1c.pck.gz",
+   "size": 55854266,
+   "sha256": "128fcee17d1ce3fbccf61c581bdeeccdbbd077f98d51ec1ad16aeb57d82784b1"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-617fc847a385.pck.gz",
-   "size": 86035481,
-   "sha256": "617fc847a38537715b5204887166fb2227dbe6b303c025b7a7e22a9ff637ca93"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-d79884fed1a3.pck.gz",
+   "size": 86495345,
+   "sha256": "d79884fed1a35a2a7b25ed1cacb93a1a65505389072a0d0c6b263c5e0b565e30"
   }
  ],
  "lanzador": {
