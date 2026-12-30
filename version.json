@@ -1,7 +1,7 @@
 {
- "version": "0.69.0",
+ "version": "0.69.1",
  "notas": [
-  "Construcción rehecha: los nueve materiales con paredes seguidas, 19 formas nuevas (dintel, almena, barandilla de escalera, escalera abierta, rampas suaves, cristal, medio suelo…) y 12 piezas de decoración. Texturas nuevas de metal y piedra y todas más limpias. Algo menos de carga en el bosque."
+  "Cristales de verdad que se rompen, sol y luna que se mueven con la hora, tejados sin parpadeo, zombis más grandes y mejor acabados, agujeros de bala de verdad, construir sin tirones y un 20 % menos de minerales"
  ],
  "archivos": [
   {
@@ -12,15 +12,15 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-910ec4b61b1f.pck.gz",
-   "size": 67081284,
-   "sha256": "910ec4b61b1f018a8b0bd8f9111863b9b5f543f5117e8c7ca6c1e6840a121f02"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-8c4eb85a3742.pck.gz",
+   "size": 67143931,
+   "sha256": "8c4eb85a37426e8054b5fc54319f4cc3e14b48ce34843ef7dfd733b3b81f926c"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-7e8a272a45ba.pck.gz",
-   "size": 101812965,
-   "sha256": "7e8a272a45ba1eab78d6569fd6e9a0d486e66fe7bc107d55d5681a8e13934953"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-252c4ebd3650.pck.gz",
+   "size": 101819725,
+   "sha256": "252c4ebd36504ce2bb46cbff6a4435c54f3b00abfa816465e7a7533fe46021fb"
   }
  ],
  "lanzador": {
