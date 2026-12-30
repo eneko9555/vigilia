@@ -1,7 +1,7 @@
 {
- "version": "0.67.1",
+ "version": "0.68.0",
  "notas": [
-  "Las olas suben y bajan por la arena, velas a mano otra vez (rueda o Z y X), sin corte de luz en la cresta de la ola y un 30 % menos de botín y recursos"
+  "Gráficos: cuatro niveles rehechos, Ultra al máximo, menos velo del sol y mira más nítida. Sonidos nuevos. Cañón de costa y mortero. Interiores del crucero, submarino y hospital, y cueva de contrabandistas. Ballenas y delfines nuevos. Océano más claro: nivel de cada isla, avisos y mejor ritmo"
  ],
  "archivos": [
   {
@@ -12,15 +12,15 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-f502aa371113.pck.gz",
-   "size": 55898504,
-   "sha256": "f502aa371113caff50ed20ee49edbe5c5c20aef6903257eca6daaa43f7f62092"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-8a4176997ddf.pck.gz",
+   "size": 62360484,
+   "sha256": "8a4176997ddfdd650cd7380417f3b4a24eb90ed5f0cf4d415f6a69308f0946ac"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-53428c004bf5.pck.gz",
-   "size": 93527070,
-   "sha256": "53428c004bf55b13dced02dacddf610bcecb64eace3a9ec01283bc53e464f78c"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-2bfd408fd4fb.pck.gz",
+   "size": 97117879,
+   "sha256": "2bfd408fd4fbf94db3ba1bcb2370f5051037e6ae34b4fb769f8b35921c89bfdb"
   }
  ],
  "lanzador": {
