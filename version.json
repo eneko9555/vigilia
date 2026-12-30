@@ -1,7 +1,7 @@
 {
- "version": "0.68.4",
+ "version": "0.68.5",
  "notas": [
-  "La escala de resolución vuelve al 100 %: por encima se pintaba de más y hundía los FPS. Ahora el ajuste dice a qué tamaño pinta y baja solo si la gráfica no puede"
+  "El juego pinta siempre a la resolución de tu monitor, nunca por encima"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-8f4f8368d67d.pck.gz",
-   "size": 62370330,
-   "sha256": "8f4f8368d67d38f5b49c0e60de94a8eb52e69a64e2549f5d6f3645468c7044a0"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-fb93272815a5.pck.gz",
+   "size": 62369933,
+   "sha256": "fb93272815a55daa4afc312454d74ca152fee6b4711849c57051897638582e17"
   },
   {
    "name": "modelos.pck",
