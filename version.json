@@ -1,7 +1,7 @@
 {
- "version": "0.66.0",
+ "version": "0.67.0",
  "notas": [
-  "Zarpar para probar todo el mar con el personaje a tope (F8), y 5 lagos nuevos en vez de 19"
+  "Barcos: conducción nueva, choque con el puerto, cañones que giran bien, vida y tripulación de los enemigos, cofres en bases y barcos, vías de agua. Bases que crecen. Olas que rompen, luz bajo el agua y texturas nuevas en todo"
  ],
  "archivos": [
   {
@@ -12,15 +12,15 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-3e34d9ecea6c.pck.gz",
-   "size": 55866546,
-   "sha256": "3e34d9ecea6c1436aa5f7098ddd92ad4ca2a9d5a2cbd81609c07ccf85139acd0"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-6a5a504aef94.pck.gz",
+   "size": 55897066,
+   "sha256": "6a5a504aef94a93771b94f4afc3656ba69aacafcf899e3d1b1f5d589ba88e801"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-d79884fed1a3.pck.gz",
-   "size": 86495345,
-   "sha256": "d79884fed1a35a2a7b25ed1cacb93a1a65505389072a0d0c6b263c5e0b565e30"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-53428c004bf5.pck.gz",
+   "size": 93527070,
+   "sha256": "53428c004bf55b13dced02dacddf610bcecb64eace3a9ec01283bc53e464f78c"
   }
  ],
  "lanzador": {
