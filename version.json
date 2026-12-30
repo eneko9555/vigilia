@@ -1,7 +1,7 @@
 {
- "version": "0.68.0",
+ "version": "0.68.1",
  "notas": [
-  "Gráficos: cuatro niveles rehechos, Ultra al máximo, menos velo del sol y mira más nítida. Sonidos nuevos. Cañón de costa y mortero. Interiores del crucero, submarino y hospital, y cueva de contrabandistas. Ballenas y delfines nuevos. Océano más claro: nivel de cada isla, avisos y mejor ritmo"
+  "Arreglo de rendimiento: Alto y Ultra van mucho más fluidos con la misma imagen, la mira del francotirador ya no atasca, y la prueba de rendimiento da más detalle"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-8a4176997ddf.pck.gz",
-   "size": 62360484,
-   "sha256": "8a4176997ddfdd650cd7380417f3b4a24eb90ed5f0cf4d415f6a69308f0946ac"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-6826e04cba83.pck.gz",
+   "size": 62361396,
+   "sha256": "6826e04cba83681441811252c951cc94c772d1041d87c5916a02b1583cca3490"
   },
   {
    "name": "modelos.pck",
