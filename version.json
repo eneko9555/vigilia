@@ -1,7 +1,7 @@
 {
- "version": "0.68.1",
+ "version": "0.68.2",
  "notas": [
-  "Arreglo de rendimiento: Alto y Ultra van mucho más fluidos con la misma imagen, la mira del francotirador ya no atasca, y la prueba de rendimiento da más detalle"
+  "Mucha menos memoria de la gráfica (los muebles lejanos ya no la ocupan y las texturas van comprimidas) y el relieve se pinta una sola vez: más fluido con la misma imagen"
  ],
  "archivos": [
   {
@@ -12,15 +12,15 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-6826e04cba83.pck.gz",
-   "size": 62361396,
-   "sha256": "6826e04cba83681441811252c951cc94c772d1041d87c5916a02b1583cca3490"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-9c9d052197d7.pck.gz",
+   "size": 62361609,
+   "sha256": "9c9d052197d726f8a170f0c1d71b65f4eddbf9fd477032d8db96b90ddd23e0c6"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-2bfd408fd4fb.pck.gz",
-   "size": 97117879,
-   "sha256": "2bfd408fd4fbf94db3ba1bcb2370f5051037e6ae34b4fb769f8b35921c89bfdb"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-a90e889ce62c.pck.gz",
+   "size": 101800777,
+   "sha256": "a90e889ce62ca9a1f2e1fced1295e02b293c09b874007924d9bb495e51374cc5"
   }
  ],
  "lanzador": {
