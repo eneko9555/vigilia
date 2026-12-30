@@ -1,7 +1,7 @@
 {
- "version": "0.62.0",
+ "version": "0.63.0",
  "notas": [
-  "El océano: puerto La Deriva, astillero, islas de los Despiertos, combate naval y la historia hasta el Almirante. Arreglados los faroles que no se encendían"
+  "Agua nueva en ríos y lagos, 19 lagos más, faroles en los barcos, braseros en La Deriva y repaso de luz"
  ],
  "archivos": [
   {
@@ -12,15 +12,15 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-126299af1a4e.pck.gz",
-   "size": 55142038,
-   "sha256": "126299af1a4e26879cc9cf04c04923dd83917ff50a87c80ee53b1685af356f91"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-6c1f9a7f025c.pck.gz",
+   "size": 55146325,
+   "sha256": "6c1f9a7f025ca92458a9d1f6d526fe9b2c19f60e52750acf1557af923fca1e98"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-61e96d9a0e3b.pck.gz",
-   "size": 85178648,
-   "sha256": "61e96d9a0e3b288dfa854514cab9b522b3a02e243205e74fee6905581027911e"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-0c89bed3f358.pck.gz",
+   "size": 85191695,
+   "sha256": "0c89bed3f358c5a79cc8f83cd55a9272bbb8d08be0746049539d1ef5e648e8f1"
   }
  ],
  "lanzador": {
