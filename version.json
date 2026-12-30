@@ -1,7 +1,7 @@
 {
- "version": "0.68.2",
+ "version": "0.68.3",
  "notas": [
-  "Mucha menos memoria de la gráfica (los muebles lejanos ya no la ocupan y las texturas van comprimidas) y el relieve se pinta una sola vez: más fluido con la misma imagen"
+  "Sombra de los rincones propia: se ve mejor que la del motor y ahorra pintar la escena una vez de más. La prueba de rendimiento mide ahora por dentro de la gráfica"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-9c9d052197d7.pck.gz",
-   "size": 62361609,
-   "sha256": "9c9d052197d726f8a170f0c1d71b65f4eddbf9fd477032d8db96b90ddd23e0c6"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-d19a921bc4ec.pck.gz",
+   "size": 62370833,
+   "sha256": "d19a921bc4ecdd71f3d458a0996e2c539535369c23602a2f9da0f31228c479c1"
   },
   {
    "name": "modelos.pck",
