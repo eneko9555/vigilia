@@ -1,7 +1,7 @@
 {
- "version": "0.65.0",
+ "version": "0.66.0",
  "notas": [
-  "Barco hospital y palafitos, tres misiones nuevas en la historia del mar, arponera de asalto y capitanes con su truco"
+  "Zarpar para probar todo el mar con el personaje a tope (F8), y 5 lagos nuevos en vez de 19"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-128fcee17d1c.pck.gz",
-   "size": 55854266,
-   "sha256": "128fcee17d1ce3fbccf61c581bdeeccdbbd077f98d51ec1ad16aeb57d82784b1"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-3e34d9ecea6c.pck.gz",
+   "size": 55866546,
+   "sha256": "3e34d9ecea6c1436aa5f7098ddd92ad4ca2a9d5a2cbd81609c07ccf85139acd0"
   },
   {
    "name": "modelos.pck",
