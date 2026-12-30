@@ -1,7 +1,7 @@
 {
- "version": "0.68.3",
+ "version": "0.68.4",
  "notas": [
-  "Sombra de los rincones propia: se ve mejor que la del motor y ahorra pintar la escena una vez de más. La prueba de rendimiento mide ahora por dentro de la gráfica"
+  "La escala de resolución vuelve al 100 %: por encima se pintaba de más y hundía los FPS. Ahora el ajuste dice a qué tamaño pinta y baja solo si la gráfica no puede"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-d19a921bc4ec.pck.gz",
-   "size": 62370833,
-   "sha256": "d19a921bc4ecdd71f3d458a0996e2c539535369c23602a2f9da0f31228c479c1"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-8f4f8368d67d.pck.gz",
+   "size": 62370330,
+   "sha256": "8f4f8368d67d38f5b49c0e60de94a8eb52e69a64e2549f5d6f3645468c7044a0"
   },
   {
    "name": "modelos.pck",
