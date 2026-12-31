@@ -1,7 +1,7 @@
 {
- "version": "0.73.1",
+ "version": "0.74.0",
  "notas": [
-  "Nubes nuevas, altas y suaves. En la orilla las olas van siempre a tierra. Si te lleva el agua, flotas sin ponerte a nadar"
+  "Recuperados los modelos buenos de bloques, árboles, rocas y muebles. Portalón de dos hojas, cofres abiertos nuevos, botellas para el agua, arbustos que se vacían y se arrancan, notas que se leen bien y muchos arreglos"
  ],
  "archivos": [
   {
@@ -12,21 +12,21 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-e523ebcff63d.pck.gz",
-   "size": 70090962,
-   "sha256": "e523ebcff63da0de42d5ffe36a73dca377ccf4777bd07d41fd0fd5a67ccd365c"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-7648103d7739.pck.gz",
+   "size": 70108288,
+   "sha256": "7648103d773979c21d815b96817ae31e7504c77c8f951444d8d78573b62797fb"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-6ce43fb27979.pck.gz",
-   "size": 86984125,
-   "sha256": "6ce43fb27979cd87b8de66ef7ef1758a3ebc5d9ccc799af3bf25a5a1858feaca"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-c727ee2e6da7.pck.gz",
+   "size": 87153386,
+   "sha256": "c727ee2e6da7054c42ee26cc28f464dde869ffd25c1601b9908347c88a4a99d7"
   },
   {
    "name": "modelos2.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos2-caa28af22dac.pck.gz",
-   "size": 52149746,
-   "sha256": "caa28af22dacab82cf42857f14992c83383cfe1efe64844c25f1a45a8ebf48ae"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos2-e3cb68b5a621.pck.gz",
+   "size": 52189192,
+   "sha256": "e3cb68b5a621bf5f0bfa294438ecc67d48356239fa824c54cfe4e8d909295ca9"
   }
  ],
  "lanzador": {
