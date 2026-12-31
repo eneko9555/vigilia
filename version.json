@@ -1,20 +1,20 @@
 {
- "version": "0.71.0",
+ "version": "0.71.1",
  "notas": [
-  "Rehechas las estaciones (banco, química, cocina y barrica, los tres niveles), el garaje, el puesto de ayudante, el huerto, las 13 trampas y todo lo eléctrico. Cada mod tiene su propia pieza y se ve en el arma y en el vehículo. La gente y las cosas de la base pesan menos de lejos."
+  "El golpe cargado del hacha ya no deslumbra contra el árbol. Icono nuevo. Arreglos menores al quitar hogueras encendidas."
  ],
  "archivos": [
   {
    "name": "juego.exe",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-4261311bb86c.exe.gz",
-   "size": 37317251,
-   "sha256": "4261311bb86c49fff5785801e81a9a976fa927f4ba3f0a51a4734b1e85befae7"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-24391fe52276.exe.gz",
+   "size": 37314742,
+   "sha256": "24391fe522766b917640e52d2a108dad0b652fee96dffd87566994ca9317f60c"
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-f5cf41c71d1a.pck.gz",
-   "size": 68940474,
-   "sha256": "f5cf41c71d1a2a5ed92fff37f65dbac80d5bf89418b5f2c5f8c9c20eeca167f9"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-55a2bff7fc41.pck.gz",
+   "size": 68944941,
+   "sha256": "55a2bff7fc41e7072276e33a1184f92299accf685871ec7c9289388e4f518aec"
   },
   {
    "name": "modelos.pck",
