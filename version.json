@@ -1,7 +1,7 @@
 {
- "version": "0.73.0",
+ "version": "0.73.1",
  "notas": [
-  "Señala con el botón central o la Y y lo ve todo el grupo. Sombras de borde limpio, también la tuya. Asfalto menos azul en sombra"
+  "Nubes nuevas, altas y suaves. En la orilla las olas van siempre a tierra. Si te lleva el agua, flotas sin ponerte a nadar"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-6029e6f60258.pck.gz",
-   "size": 68955408,
-   "sha256": "6029e6f60258cbfa5b2c9413aad4fbe24863dc68ed84fcdd667d86d0786bd0c9"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-e523ebcff63d.pck.gz",
+   "size": 70090962,
+   "sha256": "e523ebcff63da0de42d5ffe36a73dca377ccf4777bd07d41fd0fd5a67ccd365c"
   },
   {
    "name": "modelos.pck",
