@@ -1,7 +1,7 @@
 {
- "version": "0.75.0",
+ "version": "0.75.1",
  "notas": [
-  "Fuera los tirones al andar y al llegar a los sitios, en cualquier calidad. Y calidad Mínimo para equipos muy justos"
+  "Dentro de los edificios va más ligero: ya no se pinta lo que tapan las paredes y las texturas de cerca cuestan menos. Prueba de rendimiento más completa"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-260184fbedfa.pck.gz",
-   "size": 70132906,
-   "sha256": "260184fbedfa8b9526b5b5e9ae140bbaacd2b77bfb4bffa68217edec3722b137"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-10d1e561fcda.pck.gz",
+   "size": 70135114,
+   "sha256": "10d1e561fcda6c29bcd1c20ab63582d309381a5558668554ddc1bc345fa47352"
   },
   {
    "name": "modelos.pck",
@@ -24,9 +24,9 @@
   },
   {
    "name": "modelos2.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos2-bc2a3bd31ccc.pck.gz",
-   "size": 52179823,
-   "sha256": "bc2a3bd31cccd7010ed31783d5f6c55f2d62347758e9998c51bd226ed6a7be09"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos2-95afe5838f4f.pck.gz",
+   "size": 76465185,
+   "sha256": "95afe5838f4f41da4ad6fbc7ca3e3772cddf5fb4e3db83e101d0edc6a97aa64f"
   }
  ],
  "lanzador": {
