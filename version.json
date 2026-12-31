@@ -1,7 +1,7 @@
 {
- "version": "0.69.2",
+ "version": "0.70.0",
  "notas": [
-  "En Alto, las casas, los árboles y vuestras construcciones se ven con detalle desde más lejos, y las ventanas lejanas ya no son cuadrados blancos. El 20 % menos de minerales es solo bajo tierra"
+  "Armas, herramientas, ropa, armaduras, cofres, forja y recolector nuevos. Animación propia para todos los objetos. Riego eléctrico con bomba de agua. Encender el fuego con palo o pedernal, solo cuando quieras. Repaso del océano: asaltos, Almirante, barcos y coop"
  ],
  "archivos": [
   {
@@ -12,15 +12,21 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-771e83565629.pck.gz",
-   "size": 67144821,
-   "sha256": "771e8356562950bf2385ed2ef0aea137468256dfe89ff184ac57c7e54aaafa8f"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-13128b3506c6.pck.gz",
+   "size": 68642030,
+   "sha256": "13128b3506c636f49b8607ad758b2e6337552b5b94c861ed69d09c04070bb4e1"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-f3e75eeec92e.pck.gz",
-   "size": 101819517,
-   "sha256": "f3e75eeec92e07329f6519d7cba5108ec2a87fc9815922c9e0df0c873450afb8"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-2ae44a5d8c75.pck.gz",
+   "size": 70461815,
+   "sha256": "2ae44a5d8c757ec1d86ce581d136dc55f95482e5aa2d429ee2945f6db0b792e7"
+  },
+  {
+   "name": "modelos2.pck",
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos2-9c308be6b3f9.pck.gz",
+   "size": 51473541,
+   "sha256": "9c308be6b3f9dc99f8047ffb16cbb8b895957c8ffe37b932e6f05c1133d65442"
   }
  ],
  "lanzador": {
