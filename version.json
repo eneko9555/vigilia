@@ -1,7 +1,7 @@
 {
- "version": "0.74.0",
+ "version": "0.74.1",
  "notas": [
-  "Recuperados los modelos buenos de bloques, árboles, rocas y muebles. Portalón de dos hojas, cofres abiertos nuevos, botellas para el agua, arbustos que se vacían y se arrancan, notas que se leen bien y muchos arreglos"
+  "Bloques sin tiras negras ni rayas en las uniones, suelos y paredes que ya no parpadean, efectos junto al personaje en la mochila y cataplasma de hierbas para la infección"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-7648103d7739.pck.gz",
-   "size": 70108288,
-   "sha256": "7648103d773979c21d815b96817ae31e7504c77c8f951444d8d78573b62797fb"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-4551eade8143.pck.gz",
+   "size": 70125541,
+   "sha256": "4551eade8143157d59e98f4ae1b640809d43b27383bdc07f6baaae8d60718747"
   },
   {
    "name": "modelos.pck",
@@ -24,9 +24,9 @@
   },
   {
    "name": "modelos2.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos2-e3cb68b5a621.pck.gz",
-   "size": 52189192,
-   "sha256": "e3cb68b5a621bf5f0bfa294438ecc67d48356239fa824c54cfe4e8d909295ca9"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos2-bc2a3bd31ccc.pck.gz",
+   "size": 52179823,
+   "sha256": "bc2a3bd31cccd7010ed31783d5f6c55f2d62347758e9998c51bd226ed6a7be09"
   }
  ],
  "lanzador": {
