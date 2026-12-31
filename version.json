@@ -1,7 +1,7 @@
 {
- "version": "0.69.1",
+ "version": "0.69.2",
  "notas": [
-  "Cristales de verdad que se rompen, sol y luna que se mueven con la hora, tejados sin parpadeo, zombis más grandes y mejor acabados, agujeros de bala de verdad, construir sin tirones y un 20 % menos de minerales"
+  "En Alto, las casas, los árboles y vuestras construcciones se ven con detalle desde más lejos, y las ventanas lejanas ya no son cuadrados blancos. El 20 % menos de minerales es solo bajo tierra"
  ],
  "archivos": [
   {
@@ -12,15 +12,15 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-8c4eb85a3742.pck.gz",
-   "size": 67143931,
-   "sha256": "8c4eb85a37426e8054b5fc54319f4cc3e14b48ce34843ef7dfd733b3b81f926c"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-771e83565629.pck.gz",
+   "size": 67144821,
+   "sha256": "771e8356562950bf2385ed2ef0aea137468256dfe89ff184ac57c7e54aaafa8f"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-252c4ebd3650.pck.gz",
-   "size": 101819725,
-   "sha256": "252c4ebd36504ce2bb46cbff6a4435c54f3b00abfa816465e7a7533fe46021fb"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-f3e75eeec92e.pck.gz",
+   "size": 101819517,
+   "sha256": "f3e75eeec92e07329f6519d7cba5108ec2a87fc9815922c9e0df0c873450afb8"
   }
  ],
  "lanzador": {
