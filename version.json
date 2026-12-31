@@ -1,7 +1,7 @@
 {
- "version": "0.70.1",
+ "version": "0.71.0",
  "notas": [
-  "Arreglado: en la Cueva de hielo y el Laboratorio Alba los zombis se quedaban atascados arriba y no bajaban a por ti; ahora la horda baja en las once mazmorras. La música suena afinada en nueve temas que tenían notas en la octava equivocada. Aparecen rocas del desierto que no se dibujaban."
+  "Rehechas las estaciones (banco, química, cocina y barrica, los tres niveles), el garaje, el puesto de ayudante, el huerto, las 13 trampas y todo lo eléctrico. Cada mod tiene su propia pieza y se ve en el arma y en el vehículo. La gente y las cosas de la base pesan menos de lejos."
  ],
  "archivos": [
   {
@@ -12,21 +12,21 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-f06ad6f795a0.pck.gz",
-   "size": 68629534,
-   "sha256": "f06ad6f795a0a5c816008a26a9414d2e190394d15489df9d3da3f707ee26c86b"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-f5cf41c71d1a.pck.gz",
+   "size": 68940474,
+   "sha256": "f5cf41c71d1a2a5ed92fff37f65dbac80d5bf89418b5f2c5f8c9c20eeca167f9"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-2ae44a5d8c75.pck.gz",
-   "size": 70461815,
-   "sha256": "2ae44a5d8c757ec1d86ce581d136dc55f95482e5aa2d429ee2945f6db0b792e7"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-2522a1c73276.pck.gz",
+   "size": 86309536,
+   "sha256": "2522a1c7327638fbfd84f4741b810249fa4db11ae87c2101b91f7e6ec49894d7"
   },
   {
    "name": "modelos2.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos2-9c308be6b3f9.pck.gz",
-   "size": 51473541,
-   "sha256": "9c308be6b3f9dc99f8047ffb16cbb8b895957c8ffe37b932e6f05c1133d65442"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos2-caa28af22dac.pck.gz",
+   "size": 52149746,
+   "sha256": "caa28af22dacab82cf42857f14992c83383cfe1efe64844c25f1a45a8ebf48ae"
   }
  ],
  "lanzador": {
