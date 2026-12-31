@@ -1,7 +1,7 @@
 {
- "version": "0.74.3",
+ "version": "0.74.4",
  "notas": [
-  "Mucho más que registrar en los edificios grandes: hospital, hipermercado, banco, cárcel, casino y los demás"
+  "Los zombis y los Despiertos ya no abren puertas: si está cerrada, la tienen que tirar"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-a48151e8812d.pck.gz",
-   "size": 70127510,
-   "sha256": "a48151e8812de00ebaec819e9b35b049a424e783bb738cc8d2491a32f6e7c8ec"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-0cf0352e6880.pck.gz",
+   "size": 70126662,
+   "sha256": "0cf0352e68800edd862615f0e25aa3ca94c47e8b99526f792cc98ca5d06e290f"
   },
   {
    "name": "modelos.pck",
