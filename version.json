@@ -1,7 +1,7 @@
 {
- "version": "0.74.1",
+ "version": "0.74.2",
  "notas": [
-  "Bloques sin tiras negras ni rayas en las uniones, suelos y paredes que ya no parpadean, efectos junto al personaje en la mochila y cataplasma de hierbas para la infección"
+  "Fuera el parpadeo en las construcciones: revisadas todas las piezas por dentro y entre ellas. Y el doble de muebles con botín en casas y tiendas"
  ],
  "archivos": [
   {
@@ -12,15 +12,15 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-4551eade8143.pck.gz",
-   "size": 70125541,
-   "sha256": "4551eade8143157d59e98f4ae1b640809d43b27383bdc07f6baaae8d60718747"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-dc8b98b4753f.pck.gz",
+   "size": 70126779,
+   "sha256": "dc8b98b4753f1ffbd70c8c4ed6468e29c6b77f5c4959d6260025ad7f463c4acd"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-c727ee2e6da7.pck.gz",
-   "size": 87153386,
-   "sha256": "c727ee2e6da7054c42ee26cc28f464dde869ffd25c1601b9908347c88a4a99d7"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-fb17391db339.pck.gz",
+   "size": 87177930,
+   "sha256": "fb17391db3398a1430e05ccaa603dd7a35fbce7413ceb7d9ed364a1c763dd50a"
   },
   {
    "name": "modelos2.pck",
