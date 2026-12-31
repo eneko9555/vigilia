@@ -1,7 +1,7 @@
 {
- "version": "0.71.2",
+ "version": "0.72.0",
  "notas": [
-  "Amanecer y atardecer limpios: fuera la claridad que parecía niebla. Se conservan la luz rosada y la dorada, pero con los colores y las sombras de verdad. El reflejo del sol en el agua ya no quema."
+  "Mochilas de zombi nuevas: cuatro modelos según el nivel, con su mano agarrada y sus moscas. Caen mucho menos, llevan más dentro y ya no salen en el mapa: hay que verlas en el suelo. El oleaje te arrastra cuando estás en el agua, también de pie en la orilla. Nubes rehechas."
  ],
  "archivos": [
   {
@@ -12,15 +12,15 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-7c38d4a20a8c.pck.gz",
-   "size": 68941600,
-   "sha256": "7c38d4a20a8c06d1d0e9e80b360961be2c8c368748e7cfa7deb8bb950081054b"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-19adf35da421.pck.gz",
+   "size": 68946489,
+   "sha256": "19adf35da42199fa19b7785753cd2b20f10fa2fb461bcdd878b6ce33bb7ae939"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-2522a1c73276.pck.gz",
-   "size": 86309536,
-   "sha256": "2522a1c7327638fbfd84f4741b810249fa4db11ae87c2101b91f7e6ec49894d7"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-6ce43fb27979.pck.gz",
+   "size": 86984125,
+   "sha256": "6ce43fb27979cd87b8de66ef7ef1758a3ebc5d9ccc799af3bf25a5a1858feaca"
   },
   {
    "name": "modelos2.pck",
