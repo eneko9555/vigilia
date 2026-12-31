@@ -1,7 +1,7 @@
 {
- "version": "0.71.1",
+ "version": "0.71.2",
  "notas": [
-  "El golpe cargado del hacha ya no deslumbra contra el árbol. Icono nuevo. Arreglos menores al quitar hogueras encendidas."
+  "Amanecer y atardecer limpios: fuera la claridad que parecía niebla. Se conservan la luz rosada y la dorada, pero con los colores y las sombras de verdad. El reflejo del sol en el agua ya no quema."
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-55a2bff7fc41.pck.gz",
-   "size": 68944941,
-   "sha256": "55a2bff7fc41e7072276e33a1184f92299accf685871ec7c9289388e4f518aec"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-7c38d4a20a8c.pck.gz",
+   "size": 68941600,
+   "sha256": "7c38d4a20a8c06d1d0e9e80b360961be2c8c368748e7cfa7deb8bb950081054b"
   },
   {
    "name": "modelos.pck",
