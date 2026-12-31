@@ -1,7 +1,7 @@
 {
- "version": "0.74.5",
+ "version": "0.74.6",
  "notas": [
-  "Vuelven los árboles de cerca y las sombras, y las manos y las armas dejan de temblar"
+  "Las armas en primera persona ya no tiemblan al golpear, vayas a los FPS que vayas"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-013b14cb6177.pck.gz",
-   "size": 70126324,
-   "sha256": "013b14cb6177520ee1be534b6f9607eec55ee235cf79ac34d6f84cd71328fa52"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-d541dfe3eeea.pck.gz",
+   "size": 70125866,
+   "sha256": "d541dfe3eeeacadf6c8dc34102af653a5df3af7215c5e271e54ae47520e636cf"
   },
   {
    "name": "modelos.pck",
