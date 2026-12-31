@@ -1,7 +1,7 @@
 {
- "version": "0.75.2",
+ "version": "0.75.3",
  "notas": [
-  "Las lámparas y la luz de las ventanas se calculan de otra forma: mismo aspecto y mucho menos trabajo para la gráfica dentro de los edificios"
+  "Más FPS sin cambiar el aspecto: sombras de los rincones, texturas de cerca, lámparas y bosque visto por las ventanas cuestan menos"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-26ab8508df53.pck.gz",
-   "size": 70148035,
-   "sha256": "26ab8508df53cf3ca93e91b655d6415b599579053eb318735cdffa0b411c053d"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-59ef5034a0bc.pck.gz",
+   "size": 70147375,
+   "sha256": "59ef5034a0bce23b1d070f5f8c39f442f03c1b3c90cf943686fbbd77f328a885"
   },
   {
    "name": "modelos.pck",
