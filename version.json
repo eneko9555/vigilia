@@ -1,7 +1,7 @@
 {
- "version": "0.74.4",
+ "version": "0.74.5",
  "notas": [
-  "Los zombis y los Despiertos ya no abren puertas: si está cerrada, la tienen que tirar"
+  "Vuelven los árboles de cerca y las sombras, y las manos y las armas dejan de temblar"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-0cf0352e6880.pck.gz",
-   "size": 70126662,
-   "sha256": "0cf0352e68800edd862615f0e25aa3ca94c47e8b99526f792cc98ca5d06e290f"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-013b14cb6177.pck.gz",
+   "size": 70126324,
+   "sha256": "013b14cb6177520ee1be534b6f9607eec55ee235cf79ac34d6f84cd71328fa52"
   },
   {
    "name": "modelos.pck",
