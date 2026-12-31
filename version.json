@@ -1,7 +1,7 @@
 {
- "version": "0.70.0",
+ "version": "0.70.1",
  "notas": [
-  "Armas, herramientas, ropa, armaduras, cofres, forja y recolector nuevos. Animación propia para todos los objetos. Riego eléctrico con bomba de agua. Encender el fuego con palo o pedernal, solo cuando quieras. Repaso del océano: asaltos, Almirante, barcos y coop"
+  "Arreglado: en la Cueva de hielo y el Laboratorio Alba los zombis se quedaban atascados arriba y no bajaban a por ti; ahora la horda baja en las once mazmorras. La música suena afinada en nueve temas que tenían notas en la octava equivocada. Aparecen rocas del desierto que no se dibujaban."
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-13128b3506c6.pck.gz",
-   "size": 68642030,
-   "sha256": "13128b3506c636f49b8607ad758b2e6337552b5b94c861ed69d09c04070bb4e1"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-f06ad6f795a0.pck.gz",
+   "size": 68629534,
+   "sha256": "f06ad6f795a0a5c816008a26a9414d2e190394d15489df9d3da3f707ee26c86b"
   },
   {
    "name": "modelos.pck",
