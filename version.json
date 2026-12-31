@@ -1,7 +1,7 @@
 {
- "version": "0.75.1",
+ "version": "0.75.2",
  "notas": [
-  "Dentro de los edificios va más ligero: ya no se pinta lo que tapan las paredes y las texturas de cerca cuestan menos. Prueba de rendimiento más completa"
+  "Las lámparas y la luz de las ventanas se calculan de otra forma: mismo aspecto y mucho menos trabajo para la gráfica dentro de los edificios"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-10d1e561fcda.pck.gz",
-   "size": 70135114,
-   "sha256": "10d1e561fcda6c29bcd1c20ab63582d309381a5558668554ddc1bc345fa47352"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-26ab8508df53.pck.gz",
+   "size": 70148035,
+   "sha256": "26ab8508df53cf3ca93e91b655d6415b599579053eb318735cdffa0b411c053d"
   },
   {
    "name": "modelos.pck",
