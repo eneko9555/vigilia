@@ -1,7 +1,7 @@
 {
- "version": "0.74.6",
+ "version": "0.75.0",
  "notas": [
-  "Las armas en primera persona ya no tiemblan al golpear, vayas a los FPS que vayas"
+  "Fuera los tirones al andar y al llegar a los sitios, en cualquier calidad. Y calidad Mínimo para equipos muy justos"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-d541dfe3eeea.pck.gz",
-   "size": 70125866,
-   "sha256": "d541dfe3eeeacadf6c8dc34102af653a5df3af7215c5e271e54ae47520e636cf"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-260184fbedfa.pck.gz",
+   "size": 70132906,
+   "sha256": "260184fbedfa8b9526b5b5e9ae140bbaacd2b77bfb4bffa68217edec3722b137"
   },
   {
    "name": "modelos.pck",
