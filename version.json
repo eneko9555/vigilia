@@ -1,7 +1,7 @@
 {
- "version": "0.72.0",
+ "version": "0.73.0",
  "notas": [
-  "Mochilas de zombi nuevas: cuatro modelos según el nivel, con su mano agarrada y sus moscas. Caen mucho menos, llevan más dentro y ya no salen en el mapa: hay que verlas en el suelo. El oleaje te arrastra cuando estás en el agua, también de pie en la orilla. Nubes rehechas."
+  "Señala con el botón central o la Y y lo ve todo el grupo. Sombras de borde limpio, también la tuya. Asfalto menos azul en sombra"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-19adf35da421.pck.gz",
-   "size": 68946489,
-   "sha256": "19adf35da42199fa19b7785753cd2b20f10fa2fb461bcdd878b6ce33bb7ae939"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-6029e6f60258.pck.gz",
+   "size": 68955408,
+   "sha256": "6029e6f60258cbfa5b2c9413aad4fbe24863dc68ed84fcdd667d86d0786bd0c9"
   },
   {
    "name": "modelos.pck",
