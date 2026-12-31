@@ -1,7 +1,7 @@
 {
- "version": "0.74.2",
+ "version": "0.74.3",
  "notas": [
-  "Fuera el parpadeo en las construcciones: revisadas todas las piezas por dentro y entre ellas. Y el doble de muebles con botín en casas y tiendas"
+  "Mucho más que registrar en los edificios grandes: hospital, hipermercado, banco, cárcel, casino y los demás"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-dc8b98b4753f.pck.gz",
-   "size": 70126779,
-   "sha256": "dc8b98b4753f1ffbd70c8c4ed6468e29c6b77f5c4959d6260025ad7f463c4acd"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-a48151e8812d.pck.gz",
+   "size": 70127510,
+   "sha256": "a48151e8812de00ebaec819e9b35b049a424e783bb738cc8d2491a32f6e7c8ec"
   },
   {
    "name": "modelos.pck",
