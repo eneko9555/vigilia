@@ -1,7 +1,7 @@
 {
- "version": "0.75.3",
+ "version": "0.76.0",
  "notas": [
-  "Más FPS sin cambiar el aspecto: sombras de los rincones, texturas de cerca, lámparas y bosque visto por las ventanas cuestan menos"
+  "Texturas nuevas en muebles, máquinas, electrodomésticos y suelos de todos los edificios: desgaste, óxido, desconchones, paja, cartón, arpillera y mugre"
  ],
  "archivos": [
   {
@@ -12,21 +12,21 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-59ef5034a0bc.pck.gz",
-   "size": 70147375,
-   "sha256": "59ef5034a0bce23b1d070f5f8c39f442f03c1b3c90cf943686fbbd77f328a885"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-3fdf6c0da781.pck.gz",
+   "size": 70152603,
+   "sha256": "3fdf6c0da7812f95cb3938f7e892f8bfb2e52d42a5dfe11ed74b3369d861df5d"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-fb17391db339.pck.gz",
-   "size": 87177930,
-   "sha256": "fb17391db3398a1430e05ccaa603dd7a35fbce7413ceb7d9ed364a1c763dd50a"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-c1a1a47b1665.pck.gz",
+   "size": 87664644,
+   "sha256": "c1a1a47b16655433aededefbb05d79645f80e7d0f2e089a2e39811c4c501cf74"
   },
   {
    "name": "modelos2.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos2-95afe5838f4f.pck.gz",
-   "size": 76465185,
-   "sha256": "95afe5838f4f41da4ad6fbc7ca3e3772cddf5fb4e3db83e101d0edc6a97aa64f"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos2-905d2347bf15.pck.gz",
+   "size": 97198660,
+   "sha256": "905d2347bf15693b0ceabd75774253fbb2677bc74f2e6a8ee3400d5b460111a4"
   }
  ],
  "lanzador": {
