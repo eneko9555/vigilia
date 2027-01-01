@@ -1,7 +1,7 @@
 {
- "version": "0.79.1",
+ "version": "0.80.0",
  "notas": [
-  "Barriles, bidones y cubos rehechos: la tapa sale bien y se queda apoyada al lado, y por dentro se ven huecos"
+  "Escenas que cuentan lo que paso en cada casa, algunas con algo escondido. Arreglado el zombi que se quedaba flotando"
  ],
  "archivos": [
   {
@@ -12,15 +12,15 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-276152efed15.pck.gz",
-   "size": 71197278,
-   "sha256": "276152efed1570f5402149e52e08886faa00cf16b360c506bc40ba1dd4b7447a"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-6c12a825d8a8.pck.gz",
+   "size": 71219254,
+   "sha256": "6c12a825d8a83f4bf3a143df16690771819141033f1089038436fbb9cdb9e05f"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-64cce28538ff.pck.gz",
-   "size": 88163598,
-   "sha256": "64cce28538ffc59dd60c10e6a744ec1187482d3639dbdd55deecdd760b1755d6"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-cce09b3f5f21.pck.gz",
+   "size": 88649210,
+   "sha256": "cce09b3f5f21b6cbb085de541696a35f86d140f406606a38c1dc2e0bbae18b9a"
   },
   {
    "name": "modelos2.pck",
