@@ -1,7 +1,7 @@
 {
- "version": "0.85.0",
+ "version": "0.85.1",
  "notas": [
-  "Clases de verdad: cada una con sus armas y sus conjuntos en cada zona, 20 armas nuevas, el océano con las suyas y un extra por ir a juego"
+  "Los zombis ya no se quedan flotando al morir dentro de los edificios"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-ce425246817f.pck.gz",
-   "size": 71831171,
-   "sha256": "ce425246817fe2ca202d77f10cfb36e2421f378cef9ac8a56337f3ee9a61379d"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-b096acbf2697.pck.gz",
+   "size": 71831966,
+   "sha256": "b096acbf26977b0d98918de82b1de885acf55d166090acf72296017d688ce542"
   },
   {
    "name": "modelos.pck",
