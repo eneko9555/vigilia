@@ -1,7 +1,7 @@
 {
- "version": "0.76.0",
+ "version": "0.77.0",
  "notas": [
-  "Texturas nuevas en muebles, máquinas, electrodomésticos y suelos de todos los edificios: desgaste, óxido, desconchones, paja, cartón, arpillera y mugre"
+  "Sentarse, tapas y puertas de muebles que se abren con movimiento, telarañas, ratas, goteras, puertas que chirrían y humo a lo lejos. Mariposas y hojas ya no entran en los edificios"
  ],
  "archivos": [
   {
@@ -12,15 +12,15 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-3fdf6c0da781.pck.gz",
-   "size": 70152603,
-   "sha256": "3fdf6c0da7812f95cb3938f7e892f8bfb2e52d42a5dfe11ed74b3369d861df5d"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-37eec2845bf6.pck.gz",
+   "size": 71167206,
+   "sha256": "37eec2845bf6122da85d2b804d3a9214e98f7b905b96a447ed8aa0f45ecc0304"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-c1a1a47b1665.pck.gz",
-   "size": 87664644,
-   "sha256": "c1a1a47b16655433aededefbb05d79645f80e7d0f2e089a2e39811c4c501cf74"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-fb1ddeab61cf.pck.gz",
+   "size": 87797767,
+   "sha256": "fb1ddeab61cfe2e0c069284ee6783e66ef9ae43fbb7c0f12568e9a48f91048a3"
   },
   {
    "name": "modelos2.pck",
