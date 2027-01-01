@@ -1,7 +1,7 @@
 {
- "version": "0.77.0",
+ "version": "0.78.0",
  "notas": [
-  "Sentarse, tapas y puertas de muebles que se abren con movimiento, telarañas, ratas, goteras, puertas que chirrían y humo a lo lejos. Mariposas y hojas ya no entran en los edificios"
+  "Huellas en nieve, arena y barro, ropa mojada y embarrada, gotas en la vista con la lluvia y vaho con el frio"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-37eec2845bf6.pck.gz",
-   "size": 71167206,
-   "sha256": "37eec2845bf6122da85d2b804d3a9214e98f7b905b96a447ed8aa0f45ecc0304"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-7677f5ded01c.pck.gz",
+   "size": 71179309,
+   "sha256": "7677f5ded01cbc551a611f80b46c4cbf9262ad87e291aae092cd7ab772692863"
   },
   {
    "name": "modelos.pck",
