@@ -1,7 +1,7 @@
 {
- "version": "0.84.0",
+ "version": "0.85.0",
  "notas": [
-  "Equilibrio nuevo: los jefes sueltan la pieza de su arma y tú te la fabricas. Armas, armaduras y equipos ajustados por zonas"
+  "Clases de verdad: cada una con sus armas y sus conjuntos en cada zona, 20 armas nuevas, el océano con las suyas y un extra por ir a juego"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-7e0f8b708b60.pck.gz",
-   "size": 71580351,
-   "sha256": "7e0f8b708b60faa348dd42b25de49991b6a60ef2b7e0aab56080803be29ae801"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-ce425246817f.pck.gz",
+   "size": 71831171,
+   "sha256": "ce425246817fe2ca202d77f10cfb36e2421f378cef9ac8a56337f3ee9a61379d"
   },
   {
    "name": "modelos.pck",
@@ -24,9 +24,9 @@
   },
   {
    "name": "modelos2.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos2-225ff19595f4.pck.gz",
-   "size": 97402456,
-   "sha256": "225ff19595f4355ecfded42f2210dddeed33a1ddbd7fdf19a2efee72b481e2c1"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos2-2a351f3be5d7.pck.gz",
+   "size": 98442129,
+   "sha256": "2a351f3be5d71844cfdae8a2d0e4be112444926399ce788e55a00d8f0cc50793"
   }
  ],
  "lanzador": {
