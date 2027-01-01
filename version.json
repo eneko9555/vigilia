@@ -1,7 +1,7 @@
 {
- "version": "0.82.0",
+ "version": "0.83.0",
  "notas": [
-  "Pozo, candados, cajas fuertes, sótanos y armas con nombre"
+  "Repaso de toda la interfaz: las teclas salen dibujadas al mirar algo, arreglada la pestaña Equipos, iconos propios de cada vehículo y guía ordenada"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-2b2b5f54eefa.pck.gz",
-   "size": 71319134,
-   "sha256": "2b2b5f54eefabe6c67f28234b9b47579e01400d548930c8a7123003fab193211"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-5cbff85ad15d.pck.gz",
+   "size": 71449814,
+   "sha256": "5cbff85ad15db345fdce73bc65a5145b73fd2329f6e3dd95cafeefd1eede231e"
   },
   {
    "name": "modelos.pck",
