@@ -1,7 +1,7 @@
 {
- "version": "0.83.1",
+ "version": "0.84.0",
  "notas": [
-  "Fuera las armas con nombre: las cajas fuertes dan botín normal del bueno"
+  "Equilibrio nuevo: los jefes sueltan la pieza de su arma y tú te la fabricas. Armas, armaduras y equipos ajustados por zonas"
  ],
  "archivos": [
   {
@@ -12,21 +12,21 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-d2039e5f2287.pck.gz",
-   "size": 71449327,
-   "sha256": "d2039e5f22870a19f122bdac182edabae726ec3f171a6a56f24be14c2d411447"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-7e0f8b708b60.pck.gz",
+   "size": 71580351,
+   "sha256": "7e0f8b708b60faa348dd42b25de49991b6a60ef2b7e0aab56080803be29ae801"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-d31f71512864.pck.gz",
-   "size": 89993108,
-   "sha256": "d31f715128644e2bc49f5795de59237b87ac48dc265c6b9f21d5934728ffecca"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-b8649b3286d5.pck.gz",
+   "size": 89994845,
+   "sha256": "b8649b3286d55b23fab2fc9472b6151b02e814a18ae19db2c32eca0a2c222e3c"
   },
   {
    "name": "modelos2.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos2-8bbb216b8c7f.pck.gz",
-   "size": 97210204,
-   "sha256": "8bbb216b8c7fce5e889a2f30c44256df72b1a7e7760430edb484cda3e0f60fbb"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos2-225ff19595f4.pck.gz",
+   "size": 97402456,
+   "sha256": "225ff19595f4355ecfded42f2210dddeed33a1ddbd7fdf19a2efee72b481e2c1"
   }
  ],
  "lanzador": {
