@@ -1,7 +1,7 @@
 {
- "version": "0.85.1",
+ "version": "0.86.0",
  "notas": [
-  "Los zombis ya no se quedan flotando al morir dentro de los edificios"
+  "Cada clase con su arma desde el primer día. Hachas, picos y motosierra son solo herramientas y pegan menos. Todos los papeles se pueden leer. Menos animales. La cocina cuesta más. Cofres sin chirridos. El hinchado avisa antes de reventar"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-b096acbf2697.pck.gz",
-   "size": 71831966,
-   "sha256": "b096acbf26977b0d98918de82b1de885acf55d166090acf72296017d688ce542"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-0d5777abcab8.pck.gz",
+   "size": 71958951,
+   "sha256": "0d5777abcab8c6874465851c85e5d066eacb224af6084381ceb3cb521ebe4b5e"
   },
   {
    "name": "modelos.pck",
@@ -24,9 +24,9 @@
   },
   {
    "name": "modelos2.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos2-2a351f3be5d7.pck.gz",
-   "size": 98442129,
-   "sha256": "2a351f3be5d71844cfdae8a2d0e4be112444926399ce788e55a00d8f0cc50793"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos2-ff0bae9808d4.pck.gz",
+   "size": 98637296,
+   "sha256": "ff0bae9808d4f38f29bcf779d4a397acdaf456d96e96182f0ecde8c31d6d6909"
   }
  ],
  "lanzador": {
