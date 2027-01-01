@@ -1,7 +1,7 @@
 {
- "version": "0.83.0",
+ "version": "0.83.1",
  "notas": [
-  "Repaso de toda la interfaz: las teclas salen dibujadas al mirar algo, arreglada la pestaña Equipos, iconos propios de cada vehículo y guía ordenada"
+  "Fuera las armas con nombre: las cajas fuertes dan botín normal del bueno"
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-5cbff85ad15d.pck.gz",
-   "size": 71449814,
-   "sha256": "5cbff85ad15db345fdce73bc65a5145b73fd2329f6e3dd95cafeefd1eede231e"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-d2039e5f2287.pck.gz",
+   "size": 71449327,
+   "sha256": "d2039e5f22870a19f122bdac182edabae726ec3f171a6a56f24be14c2d411447"
   },
   {
    "name": "modelos.pck",
