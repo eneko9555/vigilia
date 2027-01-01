@@ -1,7 +1,7 @@
 {
- "version": "0.80.0",
+ "version": "0.81.0",
  "notas": [
-  "Escenas que cuentan lo que paso en cada casa, algunas con algo escondido. Arreglado el zombi que se quedaba flotando"
+  "Camión con plataforma donde se construye"
  ],
  "archivos": [
   {
@@ -12,15 +12,15 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-6c12a825d8a8.pck.gz",
-   "size": 71219254,
-   "sha256": "6c12a825d8a83f4bf3a143df16690771819141033f1089038436fbb9cdb9e05f"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-e961e9b44fa4.pck.gz",
+   "size": 71232421,
+   "sha256": "e961e9b44fa47f2f6a036d481d0e8f49d0e129d4f5899640bca396e85dc0d249"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-cce09b3f5f21.pck.gz",
-   "size": 88649210,
-   "sha256": "cce09b3f5f21b6cbb085de541696a35f86d140f406606a38c1dc2e0bbae18b9a"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-6b46628c6865.pck.gz",
+   "size": 89195848,
+   "sha256": "6b46628c6865e2374ac3d05f319b7dc74fadafb72117594d195cb1f09fcff766"
   },
   {
    "name": "modelos2.pck",
