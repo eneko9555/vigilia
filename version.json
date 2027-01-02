@@ -1,7 +1,7 @@
 {
- "version": "0.86.0",
+ "version": "0.87.0",
  "notas": [
-  "Cada clase con su arma desde el primer día. Hachas, picos y motosierra son solo herramientas y pegan menos. Todos los papeles se pueden leer. Menos animales. La cocina cuesta más. Cofres sin chirridos. El hinchado avisa antes de reventar"
+  "Sótanos de verdad y escondites con pistas. Estaciones a su tamaño. Armas nuevas de acero y titanio, y todo el equilibrio revisado"
  ],
  "archivos": [
   {
@@ -12,21 +12,21 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-0d5777abcab8.pck.gz",
-   "size": 71958951,
-   "sha256": "0d5777abcab8c6874465851c85e5d066eacb224af6084381ceb3cb521ebe4b5e"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-f095ec51d482.pck.gz",
+   "size": 72030870,
+   "sha256": "f095ec51d482fccf249e3f02ee85dc2a9d19e071a496bf2b3bb6c01caa8dc546"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-b8649b3286d5.pck.gz",
-   "size": 89994845,
-   "sha256": "b8649b3286d55b23fab2fc9472b6151b02e814a18ae19db2c32eca0a2c222e3c"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-1aa9e336683b.pck.gz",
+   "size": 90764634,
+   "sha256": "1aa9e336683bdfc553c32c9125f79703ec96adc4026e8a82a6cce6ac375b19e2"
   },
   {
    "name": "modelos2.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos2-ff0bae9808d4.pck.gz",
-   "size": 98637296,
-   "sha256": "ff0bae9808d4f38f29bcf779d4a397acdaf456d96e96182f0ecde8c31d6d6909"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos2-4352dd0cce48.pck.gz",
+   "size": 98833032,
+   "sha256": "4352dd0cce482fd1d35824a231668505153aab0a1cee62f9b3bf6e4414748116"
   }
  ],
  "lanzador": {
