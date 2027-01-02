@@ -1,7 +1,7 @@
 {
- "version": "0.87.0",
+ "version": "0.88.0",
  "notas": [
-  "Sótanos de verdad y escondites con pistas. Estaciones a su tamaño. Armas nuevas de acero y titanio, y todo el equilibrio revisado"
+  "Los oficios ya no bloquean nada: con el material y la estación, lo haces. Todo reequilibrado: costes, daños, conjuntos, comida y precios. El primer conjunto de clase llega antes."
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-f095ec51d482.pck.gz",
-   "size": 72030870,
-   "sha256": "f095ec51d482fccf249e3f02ee85dc2a9d19e071a496bf2b3bb6c01caa8dc546"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-6bad90711d58.pck.gz",
+   "size": 72030978,
+   "sha256": "6bad90711d582614f9b807d9705f168b6b88bc262279edb1eb05c010c8fa6c52"
   },
   {
    "name": "modelos.pck",
