@@ -1,7 +1,7 @@
 {
- "version": "0.88.0",
+ "version": "0.89.0",
  "notas": [
-  "Los oficios ya no bloquean nada: con el material y la estación, lo haces. Todo reequilibrado: costes, daños, conjuntos, comida y precios. El primer conjunto de clase llega antes."
+  "El océano, repasado: cuatro conjuntos de mar nuevos (Buzo, Ballenero, Calafate y Farero), el fondo lleno de vida con praderas, esponjas, anémonas y medusas que brillan de noche, y varios fallos corregidos."
  ],
  "archivos": [
   {
@@ -12,21 +12,27 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-6bad90711d58.pck.gz",
-   "size": 72030978,
-   "sha256": "6bad90711d582614f9b807d9705f168b6b88bc262279edb1eb05c010c8fa6c52"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-6e87efaeab65.pck.gz",
+   "size": 72301670,
+   "sha256": "6e87efaeab653733d64ed568e8ba22be64042829033964080d40b96f264285c6"
   },
   {
    "name": "modelos.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-1aa9e336683b.pck.gz",
-   "size": 90764634,
-   "sha256": "1aa9e336683bdfc553c32c9125f79703ec96adc4026e8a82a6cce6ac375b19e2"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos-af33f52cbb2d.pck.gz",
+   "size": 91566299,
+   "sha256": "af33f52cbb2d9cfc04848b4edb6069d53892c1600a89d5973c7c5f1dd630e529"
   },
   {
    "name": "modelos2.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos2-4352dd0cce48.pck.gz",
-   "size": 98833032,
-   "sha256": "4352dd0cce482fd1d35824a231668505153aab0a1cee62f9b3bf6e4414748116"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos2-29504c67b755.pck.gz",
+   "size": 84554186,
+   "sha256": "29504c67b755b805f5d8f000d2159777263eb9e9b93f44653c2082759460867e"
+  },
+  {
+   "name": "modelos3.pck",
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/modelos3-c05f27611d8f.pck.gz",
+   "size": 17624369,
+   "sha256": "c05f27611d8f7ad1499c1a2036fd766f314f79ebe65d764af9cd3033d31cc355"
   }
  ],
  "lanzador": {
