@@ -1,7 +1,7 @@
 {
- "version": "0.89.0",
+ "version": "0.90.0",
  "notas": [
-  "El océano, repasado: cuatro conjuntos de mar nuevos (Buzo, Ballenero, Calafate y Farero), el fondo lleno de vida con praderas, esponjas, anémonas y medusas que brillan de noche, y varios fallos corregidos."
+  "Dificultades equilibradas (Difícil y Pesadilla, sobre todo) y que ahora también cuentan en el mar. En la noche roja, un respiro al limpiar cada oleada, el gigante da insignias y equipo, y la horda ya no esquiva vuestras trampas."
  ],
  "archivos": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "name": "juego.pck",
-   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-6e87efaeab65.pck.gz",
-   "size": 72301670,
-   "sha256": "6e87efaeab653733d64ed568e8ba22be64042829033964080d40b96f264285c6"
+   "url": "https://raw.githubusercontent.com/eneko9555/vigilia/descargas/juego-04cdd14a99c6.pck.gz",
+   "size": 72299596,
+   "sha256": "04cdd14a99c6fcceca433a7e2a1d548429b009178b8236bf9da29c227e2f207c"
   },
   {
    "name": "modelos.pck",
